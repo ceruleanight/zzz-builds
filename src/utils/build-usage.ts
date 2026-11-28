@@ -11,6 +11,7 @@ export type BuildUsage = {
   characterId: string;
   characterName: string;
   characterRarity: string;
+  characterElement: string;
   href: string;
   isWip?: boolean;
   rank?: number;
@@ -64,6 +65,10 @@ export function getBestBuildUsage(
 
   for (const character of getContentCharacters()) {
     const characterName = getShortCharacterName(locale, character);
+    const metadata = loadJSON(character.characterPath, 'metadata.json');
+    const characterElement = String(
+      metadata?.attribute_variant ?? character.element,
+    );
     const characterHref = localizedPath(
       lang,
       getPublicCharacterSlug(character),
@@ -89,6 +94,7 @@ export function getBestBuildUsage(
             characterId: getPublicCharacterSlug(character),
             characterName,
             characterRarity: character.rarity,
+            characterElement,
             href,
             isWip,
             rank,

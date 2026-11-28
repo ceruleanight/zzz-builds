@@ -93,10 +93,10 @@ const getGroupNoteItems = (group: DiscSetGroupData) =>
                           locale={locale}
                           lang={lang}
                         />
+                        {mainGroupNoteItems.length > 0 && (
+                          <RowNoteAction items={mainGroupNoteItems} />
+                        )}
                       </div>
-                      {mainGroupNoteItems.length > 0 && (
-                        <RowNoteAction items={mainGroupNoteItems} />
-                      )}
                     </div>
                   )}
 
@@ -114,10 +114,10 @@ const getGroupNoteItems = (group: DiscSetGroupData) =>
                             locale={locale}
                             lang={lang}
                           />
+                          {noteItems.length > 0 && (
+                            <RowNoteAction items={noteItems} />
+                          )}
                         </div>
-                        {noteItems.length > 0 && (
-                          <RowNoteAction items={noteItems} />
-                        )}
                       </div>
                     );
                   })}
@@ -147,10 +147,10 @@ const getGroupNoteItems = (group: DiscSetGroupData) =>
                           locale={locale}
                           lang={lang}
                         />
+                        {noteItems.length > 0 && (
+                          <RowNoteAction items={noteItems} />
+                        )}
                       </div>
-                      {noteItems.length > 0 && (
-                        <RowNoteAction items={noteItems} />
-                      )}
                     </div>
                   );
                 })}

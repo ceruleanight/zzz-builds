@@ -1,66 +1,259 @@
+/*
+ * Design tokens (from the ZZZ Builds mockups).
+ * --element is the page accent: the agent's element on character pages,
+ * white everywhere else. --accent follows it. Each element's colour is the
+ * gradient sampled from its icon (--el-1 top, --el-2 middle, --el-3 bottom);
+ * --element is the middle stop and only a solid fallback. Use
+ * --element-grad / --element-grad-x / --element-tint-N for fills and borders. --sc is the secondary lime
+ * accent used for tags, rank badges and section slashes.
+ */
 :root {
-  --bg: #14181f;
-  --text: hsla(0, 0%, 100%, 0.85);
-  --accent: rgb(255, 215, 128);
-  --element: #30d8a0;
+  color-scheme: dark;
+  --bg: #12141a;
+  --hd: #08090c;
+  --s1: #1a1d24;
+  --s2: #232730;
+  --line: #ffffff14;
+  --ln2: #ffffff24;
+  --tx: #f0f2f5;
+  --mu: #9299a6;
+  --sc: #d8fa00;
+  --text: var(--tx);
+  --element: #fff;
+  --el-1: #fff;
+  --el-2: #fff;
+  --el-3: #fff;
+  --f: Rubik, 'Segoe UI', system-ui, sans-serif;
+}
+
+input[type='checkbox'] {
+  accent-color: #fff;
 }
 
 body {
+  --accent: var(--element);
   background: var(--bg);
   color: var(--text);
 }
 
-body[data-element="electric"] {
-  --bg: #1c374c;
-  --element: #1a9bff;
+body[data-element='electric'],
+.roster-character.electric,
+.agent-card[data-element='electric'],
+.usage-popover-card[data-element='electric'],
+.disc-roster-chip[data-element='electric'] {
+  --element: #13b0ff;
+  --el-1: #0076ff;
+  --el-2: #13b0ff;
+  --el-3: #24e1ff;
 }
 
-body[data-element="ether"] {
-  --bg: #432a4c;
-  --element: #ae5ccf;
+body[data-element='ether'],
+.roster-character.ether,
+.agent-card[data-element='ether'],
+.usage-popover-card[data-element='ether'],
+.disc-roster-chip[data-element='ether'] {
+  --element: #9455d3;
+  --el-1: #ff1829;
+  --el-2: #9455d3;
+  --el-3: #2e73ff;
 }
 
-body[data-element="fire"] {
-  --bg: #4c281c;
-  --element: #ff5a1f;
+body[data-element='fire'],
+.roster-character.fire,
+.agent-card[data-element='fire'],
+.usage-popover-card[data-element='fire'],
+.disc-roster-chip[data-element='fire'] {
+  --element: #f6450c;
+  --el-1: #ef1600;
+  --el-2: #f6450c;
+  --el-3: #ff7718;
 }
 
-body[data-element="ice"] {
-  --bg: #1d434c;
-  --element: #1ad8de;
+body[data-element='ice'],
+.roster-character.ice,
+.agent-card[data-element='ice'],
+.usage-popover-card[data-element='ice'],
+.disc-roster-chip[data-element='ice'] {
+  --element: #46e4e7;
+  --el-1: #01cfd6;
+  --el-2: #46e4e7;
+  --el-3: #87f9f7;
 }
 
-body[data-element="lumiflux"] {
-  --bg: #4c3945;
-  --element: #fface1;
+body[data-element='lumiflux'],
+.roster-character.lumiflux,
+.agent-card[data-element='lumiflux'],
+.usage-popover-card[data-element='lumiflux'],
+.disc-roster-chip[data-element='lumiflux'] {
+  --element: #ffb2e7;
+  --el-1: #ffc6fc;
+  --el-2: #ffb2e7;
+  --el-3: #ff99ce;
 }
 
-body[data-element="physical"] {
-  --bg: #4c3f1c;
-  --element: #f5b81a;
+body[data-element='physical'],
+.roster-character.physical,
+.agent-card[data-element='physical'],
+.usage-popover-card[data-element='physical'],
+.disc-roster-chip[data-element='physical'] {
+  --element: #f5b400;
+  --el-1: #fc9f00;
+  --el-2: #f5b400;
+  --el-3: #efd500;
 }
 
-body[data-element="wind"] {
-  --bg: #333f4c;
-  --element: #93f8ff;
+body[data-element='wind'],
+.roster-character.wind,
+.agent-card[data-element='wind'],
+.usage-popover-card[data-element='wind'],
+.disc-roster-chip[data-element='wind'] {
+  --element: #94c8ff;
+  --el-1: #89a7ff;
+  --el-2: #94c8ff;
+  --el-3: #9de6ff;
 }
 
-body[data-element="frost"] {
-  --bg: #29444c;
-  --element: #6bdcff;
+body[data-element='frost'],
+.roster-character.frost,
+.agent-card[data-element='frost'],
+.usage-popover-card[data-element='frost'],
+.disc-roster-chip[data-element='frost'] {
+  --element: #2fdbf1;
+  --el-1: #26fbff;
+  --el-2: #2fdbf1;
+  --el-3: #73a2ff;
 }
 
-body[data-element="auric-ink"] {
-  --bg: #4c3f27;
-  --element: #e9b45b;
+body[data-element='auric-ink'],
+.roster-character.auric-ink,
+.agent-card[data-element='auric-ink'],
+.usage-popover-card[data-element='auric-ink'],
+.disc-roster-chip[data-element='auric-ink'] {
+  --element: #deac55;
+  --el-1: #f3d49a;
+  --el-2: #deac55;
+  --el-3: #ffcc76;
 }
 
-body[data-element="honed-edge"] {
-  --bg: #32394c;
-  --element: #91adfe;
+body[data-element='honed-edge'],
+.roster-character.honed-edge,
+.agent-card[data-element='honed-edge'],
+.usage-popover-card[data-element='honed-edge'],
+.disc-roster-chip[data-element='honed-edge'] {
+  --element: #a1bcfb;
+  --el-1: #acc7f7;
+  --el-2: #a1bcfb;
+  --el-3: #898aff;
 }
 
-body[data-element="base"] {
-  --bg: #14181f;
-  --element: #f5c542;
+body[data-element='base'] {
+  --element: #fff;
+  --el-1: #fff;
+  --el-2: #fff;
+  --el-3: #fff;
+}
+
+/* Gradient helpers. Re-declared on every scope that can change the element. */
+body,
+.roster-character,
+.agent-card,
+.disc-roster-chip {
+  --element-grad: linear-gradient(180deg, var(--el-1), var(--el-2), var(--el-3));
+  --element-grad-x: linear-gradient(90deg, var(--el-1), var(--el-2), var(--el-3));
+  --element-tint-10: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 10%, transparent),
+    color-mix(in srgb, var(--el-2) 10%, transparent),
+    color-mix(in srgb, var(--el-3) 10%, transparent)
+  );
+  --element-tint-14: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 14%, transparent),
+    color-mix(in srgb, var(--el-2) 14%, transparent),
+    color-mix(in srgb, var(--el-3) 14%, transparent)
+  );
+  --element-tint-16: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 16%, transparent),
+    color-mix(in srgb, var(--el-2) 16%, transparent),
+    color-mix(in srgb, var(--el-3) 16%, transparent)
+  );
+  --element-tint-18: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 18%, transparent),
+    color-mix(in srgb, var(--el-2) 18%, transparent),
+    color-mix(in srgb, var(--el-3) 18%, transparent)
+  );
+  --element-tint-20: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 20%, transparent),
+    color-mix(in srgb, var(--el-2) 20%, transparent),
+    color-mix(in srgb, var(--el-3) 20%, transparent)
+  );
+  --element-tint-22: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 22%, transparent),
+    color-mix(in srgb, var(--el-2) 22%, transparent),
+    color-mix(in srgb, var(--el-3) 22%, transparent)
+  );
+  --element-tint-24: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 24%, transparent),
+    color-mix(in srgb, var(--el-2) 24%, transparent),
+    color-mix(in srgb, var(--el-3) 24%, transparent)
+  );
+  --element-tint-26: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 26%, transparent),
+    color-mix(in srgb, var(--el-2) 26%, transparent),
+    color-mix(in srgb, var(--el-3) 26%, transparent)
+  );
+  --element-tint-28: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 28%, transparent),
+    color-mix(in srgb, var(--el-2) 28%, transparent),
+    color-mix(in srgb, var(--el-3) 28%, transparent)
+  );
+  --element-tint-34: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 34%, transparent),
+    color-mix(in srgb, var(--el-2) 34%, transparent),
+    color-mix(in srgb, var(--el-3) 34%, transparent)
+  );
+  --element-tint-40: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 40%, transparent),
+    color-mix(in srgb, var(--el-2) 40%, transparent),
+    color-mix(in srgb, var(--el-3) 40%, transparent)
+  );
+  --element-tint-42: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 42%, transparent),
+    color-mix(in srgb, var(--el-2) 42%, transparent),
+    color-mix(in srgb, var(--el-3) 42%, transparent)
+  );
+  --element-tint-45: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 45%, transparent),
+    color-mix(in srgb, var(--el-2) 45%, transparent),
+    color-mix(in srgb, var(--el-3) 45%, transparent)
+  );
+  --element-tint-55: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 55%, transparent),
+    color-mix(in srgb, var(--el-2) 55%, transparent),
+    color-mix(in srgb, var(--el-3) 55%, transparent)
+  );
+  --element-tint-70: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 70%, transparent),
+    color-mix(in srgb, var(--el-2) 70%, transparent),
+    color-mix(in srgb, var(--el-3) 70%, transparent)
+  );
+  --element-tint-72: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 72%, transparent),
+    color-mix(in srgb, var(--el-2) 72%, transparent),
+    color-mix(in srgb, var(--el-3) 72%, transparent)
+  );
 }

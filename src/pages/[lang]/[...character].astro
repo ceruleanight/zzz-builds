@@ -101,10 +101,10 @@ const noteMarkerExplanation = t(locale, 'ui', 'Note marker explanation', undefin
                 <div class="grid">
                   {build.wengines && <WEngine wengines={build.wengines} locale={locale} lang={currentLang} />}
                   {build.discs.sets && <Disc discs={build.discs} locale={locale} lang={currentLang} />}
+                  {build.talents && <Talent talents={build.talents} locale={locale} />}
                   {build.discs.mainstats && build.discs.substats && (
                     <DiscStats discs={build.discs} locale={locale} />
                   )}
-                  {build.talents && <Talent talents={build.talents} locale={locale} />}
                 </div>
                 <Notes notes={build.notes} buildNote={build.buildNote} locale={locale} />
                 {build.buildNote?.tips?.length > 0 && (

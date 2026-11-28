@@ -1,16 +1,5 @@
 :root {
-  font-family:
-    ui-sans-serif,
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    'Segoe UI',
-    Roboto,
-    Inter,
-    Arial,
-    'Noto Sans',
-    'Helvetica Neue',
-    sans-serif;
+  font-family: var(--f, Rubik, 'Segoe UI', system-ui, sans-serif);
 }
 
 * {
@@ -24,6 +13,8 @@ body {
   margin: 0;
   padding: 0;
   font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -35,78 +26,137 @@ main,
 }
 
 .page {
-  max-width: 1200px;
+  max-width: 1160px;
   margin: 0 auto;
   padding: 0 16px;
 }
 
 a {
-  color: var(--accent);
+  color: inherit;
   text-decoration: none;
   transition: opacity 0.15s ease;
 }
 
 a:hover {
   opacity: 0.85;
+}
+
+.simple-page a:not(.not-found-link),
+.site-footer p a,
+.notes-card a,
+.build-tips a {
   text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: 0.18em;
 }
 
 .bold {
-  font-weight: 700;
+  font-weight: 800;
+}
+
+/* Page titles: italic, with the skewed accent underline. */
+.home-page h1,
+.simple-page h1,
+.wengine-page h1,
+.agents-page h1,
+.disc-set-page h1 {
+  margin: 0 0 4px;
+  color: var(--text);
+  font: italic 900 30px/1.2 var(--f);
+  text-align: left;
+}
+
+.home-page h1::after,
+.simple-page h1::after,
+.wengine-page h1::after,
+.agents-page h1::after,
+.disc-set-page h1::after {
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-top: 6px;
+  background: var(--element-grad-x);
+  content: '';
+  transform: skewX(-30deg);
+  transform-origin: left;
+}
+
+/* Section titles with the lime slash marker. */
+.credits-card h2::before,
+.roster-list-header h2::before,
+.agent-planner-bar h2::before,
+.home-last-update h2::before {
+  width: 5px;
+  height: 16px;
+  flex: none;
+  background: var(--sc);
+  content: '';
+  transform: skewX(-14deg);
 }
 
 .card {
   position: relative;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 12px;
-  padding: 14px;
-  background: rgba(0, 0, 0, 0.096);
-  backdrop-filter: blur(8px);
+  border: 1px solid var(--ln2);
+  border-radius: 16px;
+  padding: 18px;
+  background: none;
 }
 
 .card h2 {
-  margin: 0 0 30px;
-  color: var(--accent);
-  font-weight: 600;
-  letter-spacing: 0.3px;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-align: left;
+  text-transform: uppercase;
 }
 
 .card h3 {
-  margin: 30px 0 15px;
-  color: var(--accent);
-  font-weight: 500;
-  opacity: 0.9;
-  text-align: center;
+  margin: 14px 0 4px;
+  color: var(--mu);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: left;
+  text-transform: uppercase;
 }
 
 .site-footer {
+  display: flex;
   width: 100%;
-  max-width: 1100px;
+  max-width: 1160px;
   flex-shrink: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 20px;
   margin: 40px auto 0;
-  padding: 24px 16px 32px;
-  color: color-mix(in srgb, var(--text) 72%, transparent);
-  font-size: 0.85rem;
-  text-align: center;
+  border-top: 1px solid var(--line);
+  padding: 16px 16px 32px;
+  color: var(--mu);
+  font: 500 12px/1.5 system-ui, sans-serif;
+  text-align: left;
 }
 
 .footer-links {
   display: flex;
-  justify-content: center;
-  gap: 18px;
-  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: 0;
   font-weight: 600;
 }
 
 .site-footer p {
-  margin: 4px 0;
+  margin: 0;
 }
 
 .footer-version {
-  font-size: 0.72rem;
+  font-size: 11px;
   opacity: 0.8;
 }
 
@@ -122,38 +172,35 @@ a:hover {
   }
 }
 
+/* Rank number on "ranked on" chips. */
 .usage-rank-number {
-  display: grid;
-  width: 22px;
-  min-height: 22px;
-  flex: 0 0 22px;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 16px;
+  flex: 0 0 auto;
   margin-right: 6px;
-  border: 1px solid color-mix(in srgb, var(--character-rarity) 30%, transparent);
-  border-radius: 7px;
-  background: color-mix(
-    in srgb,
-    var(--character-rarity) 14%,
-    rgba(0, 0, 0, 0.22)
-  );
-  color: color-mix(in srgb, #fff 88%, var(--character-rarity) 12%);
-  font-size: 0.68rem;
+  border-radius: 4px;
+  padding: 0 5px;
+  background: color-mix(in srgb, var(--character-rarity) 20%, transparent);
+  color: var(--character-rarity);
+  font-size: 0.66rem;
   font-weight: 900;
-  line-height: 1;
+  line-height: 16px;
+  text-align: center;
+  transform: translateY(1px);
 }
 
 .wengine-ranking-chip.is-wip,
 .disc-set-usage-chip.is-wip {
-  --character-rarity: #9ca3af;
   filter: grayscale(0.65);
   opacity: 0.72;
 }
 
 .wengine-ranking-chip.is-wip .usage-rank-number,
 .disc-set-usage-chip.is-wip .usage-rank-number {
-  width: auto;
-  min-width: 32px;
-  padding: 0 4px;
+  background: var(--mu);
 }
 
 /* Placeholder shown when no image URL is available for an agent, W-Engine or Drive Disc. */
@@ -164,14 +211,13 @@ a:hover {
   width: 100%;
   height: 100%;
   min-height: 48px;
-  font-weight: 700;
-  font-size: 1.6em;
-  color: var(--roster-element, var(--element, #fff));
-  background: color-mix(in srgb, var(--roster-element, var(--element, #888)) 18%, transparent);
   border-radius: inherit;
-}
-
-.image-placeholder.character-image {
-  width: 132px;
-  height: 132px;
+  background-image: var(--element-grad), var(--element-tint-18);
+  -webkit-background-clip: text, border-box;
+  background-clip: text, border-box;
+  color: var(--element);
+  -webkit-text-fill-color: transparent;
+  font-size: 1.6em;
+  font-style: italic;
+  font-weight: 900;
 }

@@ -6,7 +6,9 @@ type OwnedUsage = {
   characterId: string;
   characterName: string;
   characterRarity: string;
+  characterElement: string;
   href: string;
+  buildName: string;
   isWip: boolean;
   pieces: 2 | 4;
   slots: {
@@ -45,6 +47,7 @@ type DiscSetBrowserData = {
     fourPieceUsage: {
       characterName: string;
       characterRarity: string;
+      characterElement: string;
       href: string;
       isWip?: boolean;
       rank?: number;
@@ -53,6 +56,7 @@ type DiscSetBrowserData = {
     twoPieceUsage: {
       characterName: string;
       characterRarity: string;
+      characterElement: string;
       href: string;
       isWip?: boolean;
       rank?: number;
@@ -136,12 +140,12 @@ const noMentionsLabel = t(locale, 'ui', 'No disc set mentions', undefined, false
     data-msg-no-agents={ui('Roster no agents')}
     data-label-two={ui('2-piece')}
     data-label-four={ui('4-piece')}
+    data-label-main-stats={ui('Main Stats')}
+    data-label-substats={ui('Substats')}
     data-msg-not-needed={ui('Roster not needed')}
   >
     <p class="disc-roster-bar-count">
-      <strong>{ui('My Agents')}:</strong>
-      <span><strong data-roster-count>0</strong> / {data.characters.length} {ui('My agents selected')}</span>
-      <a class="disc-roster-button" href={agentsHref}>{ui('Plan edit')}</a>
+      <span><strong data-roster-count>0</strong> / {data.characters.length} {ui('Plan agents summary')}</span>
     </p>
     <label class="disc-roster-mode">
       <span>{ui('Roster stats shown')}</span>
@@ -379,6 +383,7 @@ const noMentionsLabel = t(locale, 'ui', 'No disc set mentions', undefined, false
                     <a
                       class={`disc-set-usage-chip character-rarity-${usage.characterRarity}${usage.isWip ? ' is-wip' : ''}${usage.popoverHtml ? ' has-preview' : ''}`}
                       href={usage.href}
+                      data-element={usage.characterElement}
                       data-usage-popover-html={usage.popoverHtml || undefined}
                     >
                       {(usage.rank || usage.isWip) && (
@@ -419,6 +424,7 @@ const noMentionsLabel = t(locale, 'ui', 'No disc set mentions', undefined, false
                     <a
                       class={`disc-set-usage-chip character-rarity-${usage.characterRarity}${usage.isWip ? ' is-wip' : ''}${usage.popoverHtml ? ' has-preview' : ''}`}
                       href={usage.href}
+                      data-element={usage.characterElement}
                       data-usage-popover-html={usage.popoverHtml || undefined}
                     >
                       {(usage.rank || usage.isWip) && (

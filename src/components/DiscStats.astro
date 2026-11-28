@@ -45,76 +45,74 @@ const substatRows = discs.substats.substats_priority.map(
 );
 ---
 
-<div class="card recommendation-card disc-stats-card">
-  <h2>{t(locale, 'ui', 'Disc Stats', undefined, false)}</h2>
+<div class="card recommendation-card disc-main-card">
+  <h2>{t(locale, 'ui', 'Main Stats')}</h2>
 
   <div class="recommendation-card-body">
-    <div class="section recommendation-section">
-      <h3>{t(locale, 'ui', 'Main Stats')}</h3>
+    <div class="stat-grid">
+      {
+        mainStatSlots.map((slot) => {
+          const noteItems = slot.items.filter(hasNoteMarker);
 
-      <div class="stat-grid">
-        {
-          mainStatSlots.map((slot) => {
-            const noteItems = slot.items.filter(hasNoteMarker);
-
-            return (
-              <div
-                class={`stat-row${noteItems.length > 0 ? ' has-row-note' : ''}`}
-              >
-                <strong>{t(locale, 'ui', slot.label)}</strong>
-                <span>
-                  {slot.items.map((stat: StatItem, statIndex: number) => (
-                    <>
-                      {statIndex > 0 && ' / '}
-                      <span class="recommendation-label-emphasized">{stat.name}</span>
-                    </>
-                  ))}
-                </span>
+          return (
+            <div
+              class={`stat-row${noteItems.length > 0 ? ' has-row-note' : ''}`}
+            >
+              <strong>{t(locale, 'ui', slot.label)}</strong>
+              <span class="rank-content">
+                {slot.items.map((stat: StatItem, statIndex: number) => (
+                  <>
+                    {statIndex > 0 && ' / '}
+                    <span class="recommendation-label-emphasized">{stat.name}</span>
+                  </>
+                ))}
                 {noteItems.length > 0 && <RowNoteAction items={noteItems} />}
-              </div>
-            );
-          })
-        }
-      </div>
+              </span>
+            </div>
+          );
+        })
+      }
     </div>
+  </div>
+</div>
 
-    <div class="section recommendation-section">
-      <h3>{t(locale, 'ui', 'Substats')}</h3>
+<div class="card recommendation-card disc-sub-card">
+  <h2>{t(locale, 'ui', 'Substats')}</h2>
 
-      <div class="rank-list">
-        {
-          substatRows.map((row) => (
-            <div class="rank-group">
-              {row.items[0] && (
-                <div
-                  class={`rank-row${hasNoteMarker(row.items[0]) ? ' has-row-note' : ''}`}
-                >
-                  <strong class="rank-number">{row.rank}</strong>
-                  <span class="rank-content">
-                    <span class="recommendation-label-emphasized">{row.items[0].name}</span>
-                  </span>
+  <div class="recommendation-card-body">
+    <div class="rank-list">
+      {
+        substatRows.map((row) => (
+          <div class="rank-group">
+            {row.items[0] && (
+              <div
+                class={`rank-row${hasNoteMarker(row.items[0]) ? ' has-row-note' : ''}`}
+              >
+                <strong class="rank-number">{row.rank}</strong>
+                <span class="rank-content">
+                  <span class="recommendation-label-emphasized">{row.items[0].name}</span>
                   {hasNoteMarker(row.items[0]) && (
                     <RowNoteAction items={[row.items[0]]} />
                   )}
-                </div>
-              )}
+                </span>
+              </div>
+            )}
 
-              {row.hasAlternatives &&
-                row.items.slice(1).map((item) => (
-                  <div
-                    class={`rank-row alt${hasNoteMarker(item) ? ' has-row-note' : ''}`}
-                  >
-                    <span class="rank-approx">&asymp;</span>
-                    <span class="rank-content">
-                      <span class="recommendation-label-emphasized">{item.name}</span>
-                    </span>
+            {row.hasAlternatives &&
+              row.items.slice(1).map((item) => (
+                <div
+                  class={`rank-row alt${hasNoteMarker(item) ? ' has-row-note' : ''}`}
+                >
+                  <span class="rank-approx">&asymp;</span>
+                  <span class="rank-content">
+                    <span class="recommendation-label-emphasized">{item.name}</span>
                     {hasNoteMarker(item) && <RowNoteAction items={[item]} />}
-                  </div>
-                ))}
-            </div>
-          ))
-        }
-      </div>
+                  </span>
+                </div>
+              ))}
+          </div>
+        ))
+      }
     </div>
   </div>
 </div>

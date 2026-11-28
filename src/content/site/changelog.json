@@ -4,6 +4,10 @@
             "version": "3.3",
             "entries": [
                 {
+                    "date": "November 28, 2026",
+                    "changes": "The site was redesigned with a refreshed interface and updated layouts."
+                },
+                {
                     "date": "November 25, 2026",
                     "changes": "The My agents page can now sort agent cards by release date (default, newest first), alphabetically, or by type. All agent cards are now the same size."
                 },

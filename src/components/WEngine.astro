@@ -3,6 +3,7 @@ import { rankLabel } from '../utils/rank';
 import RowNoteAction from './RowNoteAction.astro';
 import WEngineInfoPopover from './WEngineInfoPopover.astro';
 import { t } from '../utils/i18n';
+import { sitePath } from '../utils/paths';
 import type {
   WEnginePassiveText,
   WEnginePassiveValue,
@@ -67,7 +68,8 @@ const formatRefinement = (refinement?: number | string) =>
 
 const hasNoteMarker = (item: WEngineItem) => Boolean(item.noteId || item.note);
 const isFreeWEngine = (item: WEngineItem) =>
-  isFreeWEngineSource(item.info?.source) || item.rarity <= 3;
+  item.info?.source !== 'Battle Pass' &&
+  (isFreeWEngineSource(item.info?.source) || item.rarity <= 3);
 const conditionalWEngines = wengines.conditional ?? [];
 const rankedWEngineGroups = wengines.wengines.map(
   (position: WEngineRank, index: number) => ({
@@ -120,12 +122,20 @@ const hasFreeWEngine =
                         locale={locale}
                         lang={lang}
                       />
-                      <span class="bold">
-                        ({rankLabel(mainItem.rarity)}){formatRefinement(mainItem.refinement)}
+                      <span class="bold wengine-rank-suffix">
+                        <img
+                          class="wengine-rank-icon"
+                          src={sitePath(`icons/rank/${rankLabel(mainItem.rarity).toLowerCase()}.png`)}
+                          alt={rankLabel(mainItem.rarity)}
+                          title={`${rankLabel(mainItem.rarity)}-${t(locale, 'ui', 'Rarity')}`}
+                          width="16"
+                          height="16"
+                        />
+                        {formatRefinement(mainItem.refinement)}
                       </span>
                     </span>
+                    {mainItemHasNote && <RowNoteAction items={[mainItem]} />}
                   </span>
-                  {mainItemHasNote && <RowNoteAction items={[mainItem]} />}
                 </div>
               )}
 
@@ -145,12 +155,20 @@ const hasFreeWEngine =
                           locale={locale}
                           lang={lang}
                         />
-                        <span class="bold">
-                          ({rankLabel(wengine.rarity)}){formatRefinement(wengine.refinement)}
+                        <span class="bold wengine-rank-suffix">
+                          <img
+                            class="wengine-rank-icon"
+                            src={sitePath(`icons/rank/${rankLabel(wengine.rarity).toLowerCase()}.png`)}
+                            alt={rankLabel(wengine.rarity)}
+                            title={`${rankLabel(wengine.rarity)}-${t(locale, 'ui', 'Rarity')}`}
+                            width="16"
+                            height="16"
+                          />
+                          {formatRefinement(wengine.refinement)}
                         </span>
                       </span>
+                      {hasNote && <RowNoteAction items={[wengine]} />}
                     </span>
-                    {hasNote && <RowNoteAction items={[wengine]} />}
                   </div>
                 );
               })}
@@ -185,12 +203,20 @@ const hasFreeWEngine =
                         locale={locale}
                         lang={lang}
                       />
-                      <span class="bold">
-                        ({rankLabel(wengine.rarity)}){formatRefinement(wengine.refinement)}
+                      <span class="bold wengine-rank-suffix">
+                        <img
+                          class="wengine-rank-icon"
+                          src={sitePath(`icons/rank/${rankLabel(wengine.rarity).toLowerCase()}.png`)}
+                          alt={rankLabel(wengine.rarity)}
+                          title={`${rankLabel(wengine.rarity)}-${t(locale, 'ui', 'Rarity')}`}
+                          width="16"
+                          height="16"
+                        />
+                        {formatRefinement(wengine.refinement)}
                       </span>
                     </span>
+                    {hasNote && <RowNoteAction items={[wengine]} />}
                   </span>
-                  {hasNote && <RowNoteAction items={[wengine]} />}
                 </div>
               );
             })}

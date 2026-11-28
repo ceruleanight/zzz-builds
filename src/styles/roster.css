@@ -1,7 +1,6 @@
 /* ---- Owned-agent roster ------------------------------------------------ */
 
 .disc-roster {
-  --roster-accent: var(--accent);
   margin: 0 0 14px;
   border: 1px solid rgba(255, 255, 255, 0.09);
   border-radius: 8px;
@@ -20,7 +19,7 @@
 }
 
 .disc-roster-title {
-  color: var(--accent);
+  color: var(--element);
   font-size: 1.05rem;
   font-weight: 800;
 }
@@ -44,6 +43,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
+  margin-bottom: 10px;
 }
 
 .disc-roster-search {
@@ -77,10 +77,10 @@
   display: inline-flex;
   min-height: 32px;
   align-items: center;
-  border: 1px solid color-mix(in srgb, var(--roster-accent) 42%, transparent);
+  border: 1px solid color-mix(in srgb, var(--element) 42%, transparent);
   border-radius: 8px;
   padding: 0 12px;
-  background: color-mix(in srgb, var(--roster-accent) 10%, transparent);
+  background: color-mix(in srgb, var(--element) 10%, transparent);
   color: var(--text);
   font: inherit;
   font-size: 0.82rem;
@@ -90,8 +90,8 @@
 
 .disc-roster-button:hover,
 .disc-roster-button:focus-visible {
-  border-color: var(--roster-accent);
-  background: color-mix(in srgb, var(--roster-accent) 22%, transparent);
+  border-color: var(--element);
+  background: color-mix(in srgb, var(--element) 22%, transparent);
   outline: none;
 }
 
@@ -221,4 +221,124 @@
   .disc-roster-group-label {
     padding-top: 0;
   }
+}
+
+/* ===== Design refresh ===== */
+.disc-roster {
+  border: 1px solid var(--ln2);
+  border-radius: 14px;
+  padding: 14px 16px;
+  background: none;
+}
+
+.disc-roster-title {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.disc-roster-count,
+.disc-roster-hint,
+.disc-roster-status {
+  color: var(--mu);
+  font-family: system-ui, sans-serif;
+  font-weight: 500;
+}
+
+.disc-roster-count strong {
+  font-weight: inherit;
+}
+
+.disc-roster-search {
+  border: 1px solid var(--line);
+  background: var(--s1);
+  color: var(--mu);
+  font: 500 11px system-ui, sans-serif;
+  text-transform: none;
+}
+
+.disc-roster-text {
+  border-color: var(--line);
+  background: var(--s1);
+  margin-bottom: 5px;
+}
+
+.disc-roster-button {
+  position: relative;
+  isolation: isolate;
+  border: 0;
+  border-radius: 0;
+  padding: 0 16px;
+  background: none;
+  color: var(--text);
+  font-weight: 800;
+}
+
+.disc-roster-button::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: var(--element-grad) border-box;
+  content: '';
+  transform: skewX(-10deg);
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) padding-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.disc-roster-button:hover,
+.disc-roster-button:focus-visible {
+  background: none;
+}
+
+.disc-roster-button:hover::before,
+.disc-roster-button:focus-visible::before {
+  border-color: transparent;
+  background:
+    var(--element-tint-16) padding-box,
+    linear-gradient(var(--bg), var(--bg)) padding-box,
+    var(--element-grad) border-box;
+  -webkit-mask: none;
+  mask: none;
+}
+
+.disc-roster-chip {
+  border-color: var(--ln2);
+  border-radius: 6px;
+  color: var(--mu);
+  font-weight: 700;
+}
+
+.disc-roster-chip[aria-pressed='true'] {
+  border-color: color-mix(in srgb, var(--element) 78%, transparent);
+  background: var(--element-tint-16);
+  color: var(--text);
+}
+
+.disc-roster-chip:not([aria-pressed='true']):hover,
+.disc-roster-chip:not([aria-pressed='true']):focus-visible {
+  border-color: color-mix(in srgb, var(--element) 78%, transparent);
+}
+
+.disc-roster-chip:not([aria-pressed='true']):focus-visible {
+  outline-color: var(--element);
+}
+
+.disc-roster-group-label,
+.disc-roster-transfer > summary {
+  color: var(--mu);
+  font-weight: 700;
+}
+
+.disc-roster-transfer {
+  border-top-color: var(--line);
 }

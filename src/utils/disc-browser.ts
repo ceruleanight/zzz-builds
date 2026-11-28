@@ -264,11 +264,22 @@ function getDiscSetEntries(
   >;
 
   const translator = new TranslationHelper(locale, {}, lang);
+  const ownedBuildNames = new Map<string, string>();
+  const getOwnedBuildName = (usage: BuildUsage) => {
+    let name = ownedBuildNames.get(usage.buildPath);
+    if (!name) {
+      name = getUsageBuildName(lang, translator, usage);
+      ownedBuildNames.set(usage.buildPath, name);
+    }
+    return name;
+  };
   const toOwnedUsage = (usage: BuildUsage, pieces: 2 | 4) => ({
     characterId: usage.characterId,
     characterName: usage.characterName,
     characterRarity: usage.characterRarity,
+    characterElement: usage.characterElement,
     href: usage.href,
+    buildName: getOwnedBuildName(usage),
     isWip: usage.isWip ?? false,
     pieces,
     // All selectable main stats, so stats a user picked on the My agents page

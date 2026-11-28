@@ -8,7 +8,7 @@ import '../../styles/theme.css';
 import '../../styles/roster.css';
 import '../../styles/agents.css';
 import { getLocale, t } from '../../utils/i18n';
-import { localizedPath, sitePath } from '../../utils/paths';
+import { sitePath } from '../../utils/paths';
 import { getLanguageStaticPaths } from '../../utils/routes';
 import { getAgentPlanData } from '../../utils/agent-plans';
 
@@ -38,7 +38,6 @@ const title = t(locale, 'ui', 'My Agents');
       <AgentPlanner
         agents={agents}
         locale={locale}
-        discsHref={localizedPath(lang, 'discs')}
       />
     </main>
     <Footer lang={lang} />

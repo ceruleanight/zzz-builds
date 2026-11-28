@@ -17,21 +17,28 @@
   --pf-searchbox-dropdown-max-height: min(360px, calc(100vh - 220px));
   width: min(94vw, 560px);
   overflow: visible;
-  border-color: color-mix(in srgb, var(--accent) 34%, transparent);
+  border-color: transparent;
   border-radius: 8px;
   background:
     linear-gradient(
-      180deg,
-      color-mix(in srgb, var(--accent) 10%, transparent),
-      transparent 42%
-    ),
-    color-mix(in srgb, var(--bg) 90%, #05080c 10%);
+        180deg,
+        transparent,
+        color-mix(in srgb, var(--bg) 90%, #05080c 10%) 42%
+      )
+      padding-box,
+    var(--element-tint-10) padding-box,
+    linear-gradient(color-mix(in srgb, var(--bg) 90%, #05080c 10%), color-mix(in srgb, var(--bg) 90%, #05080c 10%)) padding-box,
+    var(--element-tint-34) border-box;
   color: var(--text);
   font-family: inherit;
 }
 
 .site-search-modal.site-search-modal strong {
-  color: var(--accent);
+  color: var(--element);
+  background-image: var(--element-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-family: inherit;
 }
 
@@ -97,8 +104,13 @@
 }
 
 .site-search-banner-toggle input:checked + span::before {
-  border-color: color-mix(in srgb, var(--accent) 80%, transparent);
-  background: color-mix(in srgb, var(--accent) 72%, #05080c 28%);
+  border-color: transparent;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--el-1) 72%, #05080c 28%),
+    color-mix(in srgb, var(--el-2) 72%, #05080c 28%),
+    color-mix(in srgb, var(--el-3) 72%, #05080c 28%)
+  ) border-box;
 }
 
 .site-search-banner-toggle input:checked + span::after {

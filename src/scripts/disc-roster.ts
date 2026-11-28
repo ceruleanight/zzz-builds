@@ -26,7 +26,9 @@ type OwnedUsage = {
     characterId: string;
     characterName: string;
     characterRarity: string;
+    characterElement: string;
     href: string;
+    buildName: string;
     isWip: boolean;
     pieces: 2 | 4;
     slots: {
@@ -137,6 +139,49 @@ if (panel && form) {
         return node;
     };
 
+    const escapeHtml = (value: string) =>
+        value
+            .replaceAll('&', '&amp;')
+            .replaceAll('<', '&lt;')
+            .replaceAll('>', '&gt;')
+            .replaceAll('"', '&quot;')
+            .replaceAll("'", '&#39;');
+
+    const renderUsagePopover = (item: OwnedUsage) => {
+        const slotRows = item.slots
+            .map((slot) => {
+                const stats = slot.stats.map((stat) => stat.label).filter(Boolean);
+                return stats.length
+                    ? `<div class="usage-popover-row"><span class="usage-popover-slot">${escapeHtml(slot.label)}</span><span class="usage-popover-value">${escapeHtml(stats.join(' / '))}</span></div>`
+                    : '';
+            })
+            .join('');
+        const substatsByRank = new Map<number, string[]>();
+        item.substats.forEach((stat) => {
+            const names = substatsByRank.get(stat.rank) ?? [];
+            names.push(stat.label);
+            substatsByRank.set(stat.rank, names);
+        });
+        const substatChips = [...substatsByRank]
+            .map(
+                ([rank, names]) =>
+                    `<span class="usage-popover-sub"><strong>${rank}</strong>${escapeHtml(names.join(' ≈ '))}</span>`,
+            )
+            .join('');
+
+        if (!slotRows && !substatChips) return '';
+
+        return [
+            `<span class="usage-popover-header"><span class="usage-popover-name">${escapeHtml(item.characterName)}</span><span class="usage-popover-build">${escapeHtml(item.buildName)}</span></span>`,
+            slotRows
+                ? `<span class="usage-popover-section"><span class="usage-popover-title">${escapeHtml(msg('labelMainStats'))}</span>${slotRows}</span>`
+                : '',
+            substatChips
+                ? `<span class="usage-popover-section"><span class="usage-popover-title">${escapeHtml(msg('labelSubstats'))}</span><span class="usage-popover-subs">${substatChips}</span></span>`
+                : '',
+        ].join('');
+    };
+
     /**
      * The usages of one set that count: the agent is owned and chose this set
      * with this piece count. Stats are cut down to the ones the agent picked.
@@ -203,6 +248,15 @@ if (panel && form) {
                 if (index > 0) agentsEl.append(', ');
                 const link = el('a', 'disc-set-owned-agent', item.characterName);
                 link.setAttribute('href', item.href);
+                link.dataset.element = item.characterElement;
+                const popoverHtml = renderUsagePopover(item);
+                if (popoverHtml) {
+                    link.classList.add(
+                        `character-rarity-${item.characterRarity}`,
+                        'has-preview',
+                    );
+                    link.dataset.usagePopoverHtml = popoverHtml;
+                }
                 agentsEl.append(
                     link,
                     el(

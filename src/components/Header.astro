@@ -77,6 +77,13 @@ const infoLinks = [
 const isInfoCurrent = infoLinks.some((link) => link.isCurrent);
 ---
 
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,500;0,700;0,800;0,900;1,900&display=swap"
+/>
+
 <header class="site-header">
   <div class="navbar">
     <a
@@ -84,7 +91,8 @@ const isInfoCurrent = infoLinks.some((link) => link.isCurrent);
       class="logo-link"
       aria-label="ZZZ Builds home"
     >
-      <span>ZZZ Builds</span>
+      <span class="logo-zzz">ZZZ</span>
+      <span>BUILDS</span>
     </a>
 
     <div class="nav-panel" id="primary-navigation">
@@ -126,6 +134,7 @@ const isInfoCurrent = infoLinks.some((link) => link.isCurrent);
     </div>
 
     <div class="navbar-actions">
+      {languages.length > 1 && (
       <div class="language-switcher">
         <label class="language-label" for="language-select">
           {t(locale, 'ui', 'Language')}:
@@ -150,6 +159,7 @@ const isInfoCurrent = infoLinks.some((link) => link.isCurrent);
           }
         </select>
       </div>
+      )}
 
       <button
         class="nav-toggle"
@@ -202,5 +212,6 @@ const isInfoCurrent = infoLinks.some((link) => link.isCurrent);
 
 <script>
   import '../scripts/header';
+  import '../scripts/custom-select';
   import '../scripts/site-search';
 </script>

@@ -2,14 +2,14 @@
 import { t } from '../utils/i18n';
 import { compareCharacterCards } from '../scripts/character-sort.mjs';
 import type { AgentPlanEntry, PlanSetOption } from '../utils/agent-plans';
+import { sitePath } from '../utils/paths';
 
 type Props = {
   agents: AgentPlanEntry[];
   locale: any;
-  discsHref: string;
 };
 
-const { agents, locale, discsHref } = Astro.props as Props;
+const { agents, locale } = Astro.props as Props;
 
 const ui = (id: string) => t(locale, 'ui', id, undefined, false);
 
@@ -54,6 +54,15 @@ const setRows = (agent: AgentPlanEntry) =>
 
 const rankText = (set: PlanSetOption) =>
   set.isWip ? 'WIP' : set.rank !== undefined ? String(set.rank) : '';
+const agentIconElement = (agent: AgentPlanEntry) =>
+  agent.variant || agent.element;
+const agentIconLabel = (agent: AgentPlanEntry) =>
+  [
+    t(locale, 'element', agentIconElement(agent), undefined, false),
+    agent.specialtyLabel,
+  ]
+    .filter(Boolean)
+    .join(', ');
 ---
 
 <section class="agent-planner" data-agent-planner>
@@ -71,7 +80,7 @@ const rankText = (set: PlanSetOption) =>
       <span class="disc-roster-title">{ui('My Agents')}</span>
       <span class="disc-roster-count">
         <strong data-roster-count>0</strong> / {agents.length}{' '}
-        {ui('My agents selected')}
+        {ui('agents selected')}
       </span>
     </summary>
 
@@ -103,6 +112,7 @@ const rankText = (set: PlanSetOption) =>
                   data-roster-toggle
                   data-id={agent.id}
                   data-name={agent.name.toLowerCase()}
+                  data-element={agentIconElement(agent)}
                   aria-pressed="false"
                 >
                   {agent.name}
@@ -155,7 +165,6 @@ const rankText = (set: PlanSetOption) =>
           <option value="specialty">{ui('Agent type')}</option>
         </select>
       </label>
-      <a class="disc-roster-button" href={discsHref}>{ui('Plan open discs')}</a>
     </div>
   </div>
 
@@ -168,6 +177,7 @@ const rankText = (set: PlanSetOption) =>
           class={`agent-card character-rarity-${agent.rarity}`}
           data-agent-card
           data-id={agent.id}
+          data-element={agentIconElement(agent)}
           data-name={agent.name}
           data-specialty={agent.specialty}
           data-release-date={agent.releaseDate}
@@ -178,8 +188,37 @@ const rankText = (set: PlanSetOption) =>
           <header class="agent-card-header">
             <div class="agent-card-title">
               <a href={agent.href}>{agent.name}</a>
-              <span>
-                {agent.elementLabel} · {agent.buildLabel}
+              <span
+                class="agent-card-icons"
+                role="img"
+                aria-label={agentIconLabel(agent)}
+              >
+                <img
+                  src={sitePath(
+                    `icons/elements/${agentIconElement(agent)}.webp`,
+                  )}
+                  alt=""
+                  title={t(
+                    locale,
+                    'element',
+                    agentIconElement(agent),
+                    undefined,
+                    false,
+                  )}
+                  width="20"
+                  height="20"
+                />
+                {
+                  agent.specialty && (
+                    <img
+                      src={sitePath(`icons/specialties/${agent.specialty}.png`)}
+                      alt=""
+                      title={agent.specialtyLabel}
+                      width="20"
+                      height="20"
+                    />
+                  )
+                }
               </span>
             </div>
             <button type="button" class="disc-roster-button" data-plan-reset>

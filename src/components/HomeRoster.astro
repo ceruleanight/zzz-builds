@@ -129,35 +129,34 @@ const rosterCharacters = (characters as any[]).map(getCharacterViewModel);
                 )}
               </span>
 
-              <span class="roster-character-emblems" aria-hidden="true">
-                <img
-                  class="roster-character-emblem"
-                  src={sitePath(`icons/rank/${character.rarityLabel.toLowerCase()}.png`)}
-                  alt=""
-                  title={`${character.rarityLabel}-${t(locale, 'ui', 'Rarity')}`}
-                  width="28"
-                  height="28"
-                />
-                <img
-                  class="roster-character-emblem"
-                  src={sitePath(`icons/elements/${character.variant || character.element}.webp`)}
-                  alt=""
-                  title={t(locale, 'element', character.variant || character.element)}
-                  width="28"
-                  height="28"
-                />
-                <img
-                  class="roster-character-emblem"
-                  src={sitePath(`icons/specialties/${character.specialty}.png`)}
-                  alt=""
-                  title={t(locale, 'ui', character.specialty)}
-                  width="28"
-                  height="28"
-                />
-              </span>
+              <img
+                class="roster-character-rank"
+                src={sitePath(`icons/rank/${character.rarityLabel.toLowerCase()}.png`)}
+                alt=""
+                title={character.rarityLabel}
+                width="28"
+                height="28"
+                aria-hidden="true"
+              />
 
               <span class="roster-character-copy" aria-hidden="true">
                 <span class="roster-character-name">{character.name}</span>
+                <span class="roster-character-icons">
+                  <img
+                    src={sitePath(`icons/elements/${character.variant || character.element}.webp`)}
+                    alt=""
+                    title={t(locale, 'element', character.variant || character.element)}
+                    width="22"
+                    height="22"
+                  />
+                  <img
+                    src={sitePath(`icons/specialties/${character.specialty}.png`)}
+                    alt=""
+                    title={character.specialtyLabel}
+                    width="22"
+                    height="22"
+                  />
+                </span>
               </span>
 
               {character.lastUpdated && (

@@ -37,6 +37,7 @@ const buildsWithTips = builds.filter((build: any) => !build.isWip && build.build
     <div class="page character-page">
       <div class="character-page-layout">
         <aside class="character-header" aria-labelledby="character-title">
+          <div class="side-card character-profile">
           <div class="character-art-stage">
             {
               characterHeaderImage ? (
@@ -104,9 +105,12 @@ const buildsWithTips = builds.filter((build: any) => !build.isWip && build.build
               }
             </div>
           </div>
+          </div>
 
           {
             builds.length > 0 && (
+              <section class="side-card">
+              <h2>{buildLabel}</h2>
               <nav class="build-switcher" aria-label={buildLabel}>
                 {builds.map((build: any) => {
                   const isDefaultBuild = build.slug === defaultBuildSlug && !build.isWip;
@@ -133,6 +137,7 @@ const buildsWithTips = builds.filter((build: any) => !build.isWip && build.build
                   );
                 })}
               </nav>
+              </section>
             )
           }
 

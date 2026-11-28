@@ -63,6 +63,8 @@ function show(chip: HTMLElement, button: HTMLElement | null = null) {
     activeChip = chip;
     card.innerHTML = html;
     card.classList.remove('character-rarity-4', 'character-rarity-5');
+    if (chip.dataset.element) card.dataset.element = chip.dataset.element;
+    else card.removeAttribute('data-element');
     const rarity = chip.className.match(/character-rarity-(\d)/)?.[0];
     if (rarity) card.classList.add(rarity);
     chip.setAttribute('aria-describedby', 'usage-popover-card');

@@ -5,7 +5,6 @@ import {
   loadJSON,
   normalizeVersion,
   readJSONFile,
-  toTitleCase,
 } from './content';
 import { getCharacterBuilds, getContentCharacters } from './content-tree';
 import {
@@ -46,6 +45,7 @@ export type AgentPlanEntry = {
   name: string;
   rarity: string;
   element: string;
+  variant: string;
   elementLabel: string;
   /** Specialty id (attack, stun, ...) and its label; the agent "type". */
   specialty: string;
@@ -54,7 +54,6 @@ export type AgentPlanEntry = {
   releaseDate: string;
   versionReleased: string;
   href: string;
-  buildLabel: string;
   sets: PlanSetOption[];
   slots: MainStatSlot[];
   /** First recommendation for every choice; used until the user picks. */
@@ -152,6 +151,7 @@ export function getAgentPlanData(lang = 'en'): AgentPlanEntry[] {
         name: getShortCharacterName(locale, character),
         rarity: character.rarity,
         element: character.element,
+        variant: metadata.attribute_variant ?? '',
         elementLabel: t(locale, 'element', character.element, undefined, false),
         specialty,
         specialtyLabel: specialty
@@ -161,11 +161,6 @@ export function getAgentPlanData(lang = 'en'): AgentPlanEntry[] {
           typeof metadata.release_date === 'string' ? metadata.release_date : '',
         versionReleased: normalizeVersion(metadata.version_released),
         href: `${localizedPath(lang, id)}?build=${encodeURIComponent(build.name)}`,
-        buildLabel: translator.translateNoteText(
-          buildNotes?.name?.[lang] ??
-            buildNotes?.name?.en ??
-            toTitleCase(build.name),
-        ),
         sets,
         slots,
         defaults: {

@@ -54,8 +54,8 @@ const talentRows = talents.talents.map(
                       <span class="recommendation-label-emphasized">{item.name}</span>
                     </>
                   ))}
+                  {noteItems.length > 0 && <RowNoteAction items={noteItems} />}
                 </span>
-                {noteItems.length > 0 && <RowNoteAction items={noteItems} />}
               </div>
 
               {talent.alternativeItems.map((item) => (
@@ -65,8 +65,8 @@ const talentRows = talents.talents.map(
                   <span class="rank-approx">&asymp;</span>
                   <span class="rank-content">
                     <span class="recommendation-label-emphasized">{item.name}</span>
+                    {hasNoteMarker(item) && <RowNoteAction items={[item]} />}
                   </span>
-                  {hasNoteMarker(item) && <RowNoteAction items={[item]} />}
                 </div>
               ))}
             </div>
