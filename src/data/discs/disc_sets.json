@@ -413,5 +413,34 @@
         "4p": {
             "en": "Triggering a critical hit with a Basic Attack, Dodge Counter or EX Special Attack increases the equippers ATK by 9% for 6s. The buff duration for different skills are calculated separately."
         }
+    },
+    "monument-of-the-star": {
+        "rarity": 5,
+        "version_released": "3.4",
+        "tags": [
+            "def",
+            "crit"
+        ],
+        "2p": {
+            "en": "DEF +16%"
+        },
+        "4p": {
+            "en": "The equipper's CRIT Rate increases by 12%. When the equipper deals Fire Sharp DMG, they ignore 20% of the enemy's DEF."
+        }
+    },
+    "bloodwing-nocturne": {
+        "rarity": 5,
+        "version_released": "3.4",
+        "tags": [
+            "er",
+            "crit",
+            "stun"
+        ],
+        "2p": {
+            "en": "Energy Regen +20%"
+        },
+        "4p": {
+            "en": "The equipper's CRIT DMG increases by 30%, and Daze dealt by attacks increases by 5%. If the equipper is a Stun character, using an EX Special Attack or Chain Attack while their CRIT Rate is greater than or equal to 50% increases all squad members' Sharp DMG dealt by 8% for 25s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad."
+        }
     }
 }

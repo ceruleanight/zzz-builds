@@ -1,4 +1,35 @@
 {
+    "iridescent-starsong": {
+        "rarity": 5,
+        "passive": {
+            "en": "Grand Nocturne: Shield granted by the equipper is increased by {{value}}%. When the equipper grants Shield, the whole squad's Laceration DMG increases by {{value}}% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad."
+        },
+        "r1": [
+            15,
+            15
+        ],
+        "r2": [
+            17.3,
+            17.3
+        ],
+        "r3": [
+            19.5,
+            19.5
+        ],
+        "r4": [
+            21.8,
+            21.8
+        ],
+        "r5": [
+            24,
+            24
+        ],
+        "substat": "hp%",
+        "level_max": {
+            "base_attack": 713,
+            "substat_value": "30%"
+        }
+    },
     "half-sugar-bunny": {
         "rarity": 5,
         "passive": {

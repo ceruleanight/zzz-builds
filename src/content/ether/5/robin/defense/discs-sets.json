@@ -1,0 +1,36 @@
+{
+    "disc_sets": [
+        {
+            "groups": [
+                {
+                    "items": [
+                        {
+                            "name": "bunny-in-wonderland",
+                            "pieces": 4,
+                            "note": {
+                                "en": "Best in slot. Its ramping damage bonus is easy to reach and is the longest-lasting buff set available to her, and it makes her HP requirements easier to hit."
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "two_piece_sets": [
+        {
+            "groups": [
+                {
+                    "items": [
+                        {
+                            "name": "yunkui-tales",
+                            "pieces": 2,
+                            "note": {
+                                "en": "Recommended. It reduces the hunt for HP substats, and Energy Regen, the usual alternative for supports, does not help her because she does not need Energy to work at full efficiency."
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

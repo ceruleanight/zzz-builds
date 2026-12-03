@@ -949,7 +949,7 @@ export function getCharacterPageData({
                 ? translatedCharacterName
                 : toTitleCase(contentSlug),
         metadata: metadataWithAssets,
-        // Variants (Frost, Auric Ink, Honed Edge) get their own page colour.
+        // Variants (Frost, Auric Ink, Honed Edge, Genesis Flare) get their own page colour.
         element: metadata?.attribute_variant ?? foundPath.element,
         baseElement: foundPath.element,
         rarity: foundPath.rarity,

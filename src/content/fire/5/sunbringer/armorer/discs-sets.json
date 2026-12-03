@@ -1,0 +1,79 @@
+{
+    "disc_sets": [
+        {
+            "groups": [
+                {
+                    "items": [
+                        {
+                            "name": "monument-of-the-star",
+                            "pieces": 4,
+                            "note": {
+                                "en": "Best in slot (100%). Defense Ignore scales better the more an agent already has, and she has 20% from her kit. Pair it with Woodpecker Electro to hit her CRIT Rate thresholds more easily, which matters because Laceration DMG scales so highly. Inferno Metal's Fire DMG bonus is stronger if you already have enough CRIT Rate substats. Puffer Electro works, but its PEN Ratio conflicts with Defense Ignore."
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "groups": [
+                {
+                    "items": [
+                        {
+                            "name": "thorned-rose",
+                            "pieces": 4,
+                            "note": {
+                                "en": "About 95%. Not recommended, because it lacks the Defense Ignore of Monument of the Star, and its CRIT Rate bonus at DEF thresholds is weaker than 20% Defense Ignore. Use Inferno Metal as the 2-piece if you run it."
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "two_piece_sets": [
+        {
+            "groups": [
+                {
+                    "items": [
+                        {
+                            "name": "woodpecker-electro",
+                            "pieces": 2,
+                            "note": {
+                                "en": "Recommended with Monument of the Star."
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "groups": [
+                {
+                    "items": [
+                        {
+                            "name": "inferno-metal",
+                            "pieces": 2
+                        }
+                    ]
+                },
+                {
+                    "items": [
+                        {
+                            "name": "thorned-rose",
+                            "pieces": 2
+                        }
+                    ]
+                },
+                {
+                    "items": [
+                        {
+                            "name": "puffer-electro",
+                            "pieces": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

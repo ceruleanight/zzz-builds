@@ -1,0 +1,48 @@
+{
+    "wengines": [
+        {
+            "items": [
+                {
+                    "name": "iridescent-starsong",
+                    "pieces": 1,
+                    "note": {
+                        "en": "Her signature and best option (S5 is about 110%). It boosts Laceration DMG, which suits Armorer teams, and the bonus extends to damaging Stunners too. Its HP advanced stat greatly helps her reach her HP requirements."
+                    }
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "tusks-of-fury",
+                    "pieces": 1,
+                    "note": {
+                        "en": "About 92% damage and 107% Daze. It does not help her reach her HP requirements, but the extra Daze for the whole squad, especially with a Stun agent, can mean faster Stun rotations. If her signature does not lead to 4 Stuns in a run but this does, it can outperform her signature."
+                    }
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "half-sugar-bunny",
+                    "pieces": 1,
+                    "note": {
+                        "en": "About 85% damage and 100% Daze. Its main stat helps max her buff. Its passive is not entirely wasted in an Armorer team, since the 10% ATK helps a Stun agent, but its other effects (like Max HP) do nothing for Armorers."
+                    }
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "original-transmorpher",
+                    "pieces": 5,
+                    "note": {
+                        "en": "About 85% damage and 101% Daze. A budget option that helps close the gap for her harsh HP requirements, but its Daze bonus does not work because she spends much of her time unable to be hit."
+                    }
+                }
+            ]
+        }
+    ]
+}

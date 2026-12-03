@@ -1,6 +1,15 @@
 {
     "groups": [
         {
+            "version": "3.4",
+            "entries": [
+                {
+                    "date": "December 02, 2026",
+                    "changes": "Added Sunbringer and Robin with builds, plus the new W-Engines Dragonfire Mirage and Iridescent Starsong and the new Drive Disc sets Monument of the Star and Bloodwing Nocturne."
+                }
+            ]
+        },
+        {
             "version": "3.3",
             "entries": [
                 {

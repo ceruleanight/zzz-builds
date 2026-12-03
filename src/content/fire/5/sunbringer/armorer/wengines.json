@@ -1,0 +1,59 @@
+{
+    "wengines": [
+        {
+            "items": [
+                {
+                    "name": "dragonfire-mirage",
+                    "pieces": 1,
+                    "note": {
+                        "en": "Her best in slot without question. Its DEF main stat, CRIT Rate and Fire DMG bonus all suit her, and the Fire Sharp DMG bonus is a mostly unsaturated, separate multiplier, so it hits much harder than it looks. S5 is about 113%."
+                    }
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "crimson-thirst",
+                    "pieces": 1,
+                    "note": {
+                        "en": "About 85%. A very good stat stick. Its DEF and CRIT Rate bonuses are welcome, but its other effects do not activate on her."
+                    }
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "bloodmarrow-coffer",
+                    "pieces": 5,
+                    "note": {
+                        "en": "About 81% at S5 (about 79% at S1). She meets its CRIT Rate condition easily after 100% CRIT Rate, but the damage bonus is generic and can saturate."
+                    }
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "catty-luck",
+                    "pieces": 5,
+                    "note": {
+                        "en": "About 80%. Usable for its raw DEF, but you will need to seek out more CRIT Rate substats to compensate without oversaturating it."
+                    }
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "candlelit-scheme",
+                    "pieces": 5,
+                    "note": {
+                        "en": "About 78%. Not ideal. It gives a decent amount of DEF and CRIT Rate, but the secondary part of its effect is usually inactive, so the DMG bonus is missed."
+                    }
+                }
+            ]
+        }
+    ]
+}

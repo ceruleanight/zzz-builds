@@ -1,4 +1,41 @@
 {
+    "dragonfire-mirage": {
+        "rarity": 5,
+        "passive": {
+            "en": "Scorching Breath: CRIT Rate increases by {{value}}%. When the equipper activates an EX Special Attack or enters combat, their Fire DMG increases by {{value}}% and their Fire Sharp DMG increases by {{value}}% for 25s. Repeated triggers reset the duration."
+        },
+        "r1": [
+            20,
+            20,
+            10
+        ],
+        "r2": [
+            22,
+            23,
+            11.5
+        ],
+        "r3": [
+            24,
+            26,
+            13
+        ],
+        "r4": [
+            26,
+            29,
+            14.5
+        ],
+        "r5": [
+            28,
+            32,
+            16
+        ],
+        "substat": "def%",
+        "base_stat": "def",
+        "level_max": {
+            "base_attack": 446,
+            "substat_value": "48%"
+        }
+    },
     "crimson-thirst": {
         "rarity": 5,
         "passive": {

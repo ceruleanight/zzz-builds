@@ -146,6 +146,17 @@ body[data-element='honed-edge'],
   --el-3: #898aff;
 }
 
+body[data-element='genesis-flare'],
+.roster-character.genesis-flare,
+.agent-card[data-element='genesis-flare'],
+.usage-popover-card[data-element='genesis-flare'],
+.disc-roster-chip[data-element='genesis-flare'] {
+  --element: #5c9efc;
+  --el-1: #555de5;
+  --el-2: #5c9efc;
+  --el-3: #69edf0;
+}
+
 body[data-element='base'] {
   --element: #fff;
   --el-1: #fff;

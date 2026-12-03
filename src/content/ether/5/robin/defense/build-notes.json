@@ -1,0 +1,26 @@
+{
+    "name": {
+        "en": "Defense Support"
+    },
+    "best": true,
+    "notes": [
+        {
+            "en": "[[character:robin]] is an off-field Defense Support who spends about 99% of her time off-field and is one of the easiest agents to play. Her Harmonic Shield scales with her initial Max HP and gives the whole squad Rousing Aria (+10% DMG for 20s). Her Backstage Concerto state grants Guardian Aria, a DEF bonus that scales with her initial Max HP above 16,000 and maxes out at 26,000."
+        },
+        {
+            "en": "Target stats at level 60: HP 26,000+, CRIT Rate 30%+, CRIT DMG 50%+, DEF 1,200+ and ATK 1,900+. HP matters most. Stack HP% and flat HP until you reach 26,000 initial HP, then move on to CRIT Rate and CRIT DMG."
+        },
+        {
+            "en": "Rotation: with an Armorer or Stun teammate she starts with 3,000 Decibels, so use her Ultimate at the start of the fight, then Quick Assist out of her to enter Backstage Concerto. Her off-field Aftershock gives 20 Starglow every 10s. At 120 Starglow, swap her in for the Entry Skill (this gives an Accent Beat), then swap out again so that the Accent Beat is consumed and Guardian Aria rises. Repeat this about twice per fight."
+        },
+        {
+            "en": "She has low priority for Counter Assists on purpose: it is better to let the Armorer do it. Her Chain Attack is weak and not worth using over the DPS agent's Chain Attack. Her Ultimate also restores 20 Sharpness to Armorers, which helps those who burn Sharpness too fast."
+        },
+        {
+            "en": "[[character:sunbringer]] and [[character:claret]] are her best partners. Both like how hands-off she is, and the DEF bonus matters a lot to Armorers. Her buff timings can be refreshed quickly in or out of Stun and still leave plenty of time for damage. She also adds ATK to all Stun agents on the squad."
+        },
+        {
+            "en": "The W-Engine ranking was calculated with [[character:sunbringer]] (Dragonfire Mirage) and [[character:roxy]] (Crimson Moon Casket) as teammates. Percentages are relative to her signature at S1, and both damage and Daze output were considered, though utility can matter more than the numbers."
+        }
+    ]
+}
