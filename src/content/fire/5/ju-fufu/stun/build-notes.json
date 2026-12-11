@@ -3,10 +3,37 @@
         "en": "Stun"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: Impact 139 to 160+, ATK 3,100-3,400, HP 11,000+, DEF 850+, CRIT Rate 50%+ (If using 4P King of the Summit)."
+            "stat": "impact",
+            "min": 139,
+            "max": 160,
+            "open_ended": true
         },
+        {
+            "stat": "atk",
+            "min": 3100,
+            "max": 3400
+        },
+        {
+            "stat": "hp",
+            "min": 11000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 850,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 50,
+            "unit": "%",
+            "open_ended": true,
+            "note": "If using 4P King of the Summit"
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:yixuan]]; [[character:evelyn]], [[character:hugo]], [[character:soldier-11]], [[character:anby]], [[character:soldier-0-anby]]; [[character:trigger]], [[character:lighter]]; [[character:banyue]]; [[character:orphie-magus]]; [[character:lucia]]; [[character:manato]]; [[character:yidhari]]."
         }

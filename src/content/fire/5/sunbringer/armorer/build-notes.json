@@ -3,12 +3,31 @@
         "en": "Armorer DPS"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "def",
+            "min": 2300,
+            "max": 2600,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 8000,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 128,
+            "unit": "%",
+            "note": "with her signature"
+        }
+    ],
     "notes": [
         {
             "en": "[[character:sunbringer]] is a three-in-one Armorer (Lindverne, Eldreda and Dracaene) who deals Sharp DMG that scales with DEF. Her Genesis Flare DMG is a Fire sub-attribute and behaves like Fire (Fire DMG bonuses apply): its Attribute Anomaly is a one-time burst instead of damage over time, and it adds a little Gash buildup. She wants a lot of field time, and Manual Chain should be on to play her at full strength."
         },
         {
-            "en": "Her CRIT DMG is converted into CRIT Rate (1% initial CRIT DMG gives 0.35% CRIT Rate), and only initial CRIT DMG counts. Aim for CRIT Rate as close to 200% as possible after her Core Passive, W-Engine and team buffs. Target stats at level 60: DEF 2,300 to 2,600+, HP 8,000+ and CRIT Rate 128% with her signature."
+            "en": "Her CRIT DMG is converted into CRIT Rate (1% initial CRIT DMG gives 0.35% CRIT Rate), and only initial CRIT DMG counts. Aim for CRIT Rate as close to 200% as possible after her Core Passive, W-Engine and team buffs."
         },
         {
             "en": "Gameplan: keep Gash on the enemy with EX Specials and Basic Attacks. Every Gash stack consumed by any Armorer gives her 40 Wishfire (max 160). At 120 Wishfire, the held Basic Attack (Gathering Blades) converts it into Chain Teeth and Flag Order, which unlock the enhanced EX Specials. Ultimate 1 turns Flag Order into Wishcore, which unlocks Ultimate 2, the skill that triggers Emberburst. Emberburst damage is fixed by the Embermark recorded beforehand, so buffs applied at the moment it triggers do not increase it. Since Ultimate 2 needs Flag Order, using the second enhanced EX Special first can lock you out of it."

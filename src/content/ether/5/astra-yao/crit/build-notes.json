@@ -2,12 +2,36 @@
     "name": {
         "en": "CRIT Build"
     },
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 3430,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 10500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "er",
+            "min": 0,
+            "max": 130,
+            "unit": "%",
+            "note": "depends on your 2-piece set, Disc 6 and W-Engine"
+        }
+    ],
     "notes": [
         {
             "en": "[[character:astra-yao]] needs about 3,430 ATK to get the full team-wide buff from her Core Skill. Reaching that ATK breakpoint with your set bonus, main stats, substats and W-Engine is the most important thing to do with her."
         },
         {
-            "en": "Target stats at level 60: ATK 3,430+, HP 10,500+, DEF 800+ and Energy Regen 0 to 130% (depends on your 2-piece set, Disc 6 and W-Engine). More Energy Regen is the same as more free Quick Assists, so pick it up whenever it does not stop you reaching the ATK goal."
+            "en": "More Energy Regen is the same as more free Quick Assists, so pick it up whenever it does not stop you reaching the ATK goal."
         },
         {
             "en": "After those goals, stack either CRIT or Anomaly Proficiency, but not both. Any amount of either helps."

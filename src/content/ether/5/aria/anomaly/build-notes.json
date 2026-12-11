@@ -3,12 +3,38 @@
         "en": "Anomaly"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2600,
+            "max": 2900,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 750,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 330,
+            "max": 420,
+            "open_ended": true
+        },
+        {
+            "stat": "am",
+            "min": 184,
+            "max": 244
+        }
+    ],
     "notes": [
         {
             "en": "[[character:aria]] works best when she bursts during Stun, so she is ideally run with a Stunner. Few Stunners have an Additional Ability that matches her, so the stunner pick matters less than the Anomaly applying."
-        },
-        {
-            "en": "Target stats at level 60: ATK 2,600 to 2,900+, HP 9,500+, DEF 750+, Anomaly Proficiency 330 to 420+ and Anomaly Mastery 184 to 244."
         },
         {
             "en": "[[character:sunna]] is a perfect match: strong buffs, Cat's Gaze scaling with Anomaly agents, frequent Ether Veil refreshes so Aria rarely lacks Fandom Power stacks, and a Stun DMG multiplier that suits her. [[character:yuzuha]] is also a top partner."

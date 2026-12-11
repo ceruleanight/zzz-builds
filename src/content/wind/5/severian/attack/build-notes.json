@@ -3,12 +3,43 @@
         "en": "DPS"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2800,
+            "max": 3200,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 750,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 79.4,
+            "unit": "%",
+            "note": "with the signature W-Engine (100% in combat)"
+        },
+        {
+            "stat": "cd",
+            "min": 150,
+            "max": 210,
+            "unit": "%",
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:severian]] works best with high CRIT Rate. His Additional Ability's ATK bonus is hard to max out without plenty of substats or a 2-piece CRIT Rate set, even with his signature."
         },
         {
-            "en": "Target stats at level 60: ATK 2,800 to 3,200+, HP 9,500+, DEF 750+, CRIT Rate 79.4% with the signature W-Engine (100% in combat) and CRIT DMG 150 to 210%+. The W-Engine main stat and Disc 4 pick give the CRIT DMG a large range."
+            "en": "The W-Engine main stat and Disc 4 pick give the CRIT DMG a large range."
         },
         {
             "en": "[[character:norma]] is a very competitive Stunner. Her passive playstyle gives him plenty of opportunities to counter, and her extra resources and Decibels make it easier to set up Ultimates and enhanced Basics for burst. There is little room for her Chain Attack conversion in stuns."

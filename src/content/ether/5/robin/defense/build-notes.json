@@ -3,12 +3,41 @@
         "en": "Defense Support"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "hp",
+            "min": 26000,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 30,
+            "unit": "%",
+            "open_ended": true
+        },
+        {
+            "stat": "cd",
+            "min": 50,
+            "unit": "%",
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 1200,
+            "open_ended": true
+        },
+        {
+            "stat": "atk",
+            "min": 1900,
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:robin]] is an off-field Defense Support who spends about 99% of her time off-field and is one of the easiest agents to play. Her Harmonic Shield scales with her initial Max HP and gives the whole squad Rousing Aria (+10% DMG for 20s). Her Backstage Concerto state grants Guardian Aria, a DEF bonus that scales with her initial Max HP above 16,000 and maxes out at 26,000."
         },
         {
-            "en": "Target stats at level 60: HP 26,000+, CRIT Rate 30%+, CRIT DMG 50%+, DEF 1,200+ and ATK 1,900+. HP matters most. Stack HP% and flat HP until you reach 26,000 initial HP, then move on to CRIT Rate and CRIT DMG."
+            "en": "HP matters most. Stack HP% and flat HP until you reach 26,000 initial HP, then move on to CRIT Rate and CRIT DMG."
         },
         {
             "en": "Rotation: with an Armorer or Stun teammate she starts with 3,000 Decibels, so use her Ultimate at the start of the fight, then Quick Assist out of her to enter Backstage Concerto. Her off-field Aftershock gives 20 Starglow every 10s. At 120 Starglow, swap her in for the Entry Skill (this gives an Accent Beat), then swap out again so that the Accent Beat is consumed and Guardian Aria rises. Repeat this about twice per fight."

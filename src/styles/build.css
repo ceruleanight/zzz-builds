@@ -447,7 +447,7 @@
 
 .grid > .recommendation-card.talent-card {
   grid-column: 4 / span 3;
-  grid-row: 2 / span 2;
+  grid-row: 2;
   align-self: stretch;
 }
 
@@ -459,6 +459,13 @@
 .grid > .recommendation-card.disc-sub-card {
   grid-column: 1 / span 3;
   grid-row: 3;
+}
+
+.grid > .card.notes-card.target-stats-card {
+  grid-column: 4 / span 3;
+  grid-row: 3;
+  align-self: start;
+  margin-top: 0;
 }
 
 /* Main-column cards: plain, separated by a top rule, numbered 01, 02... */
@@ -1410,7 +1417,8 @@
 @media (max-width: 1100px) {
   .grid > .recommendation-card,
   .grid > .disc-main-card,
-  .grid > .disc-sub-card {
+  .grid > .disc-sub-card,
+  .grid > .target-stats-card {
     grid-column: span 3;
   }
 }
@@ -1481,7 +1489,8 @@
 
   .grid > .recommendation-card,
   .grid > .disc-main-card,
-  .grid > .disc-sub-card {
+  .grid > .disc-sub-card,
+  .grid > .target-stats-card {
     grid-column: 1 / -1;
   }
 
@@ -1489,7 +1498,8 @@
   .grid > .recommendation-card.disc-sets-card,
   .grid > .recommendation-card.talent-card,
   .grid > .recommendation-card.disc-main-card,
-  .grid > .recommendation-card.disc-sub-card {
+  .grid > .recommendation-card.disc-sub-card,
+  .grid > .target-stats-card {
     grid-column: 1 / -1;
     grid-row: auto;
     align-self: start;

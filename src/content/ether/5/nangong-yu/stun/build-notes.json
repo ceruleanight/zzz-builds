@@ -3,10 +3,36 @@
         "en": "Stun"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: ATK 2,200 to 2,500+, HP 9,500+, DEF 750+, Anomaly Proficiency 280 to 350+, Anomaly Mastery 173 to 211."
+            "stat": "atk",
+            "min": 2200,
+            "max": 2500,
+            "open_ended": true
         },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 750,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 280,
+            "max": 350,
+            "open_ended": true
+        },
+        {
+            "stat": "am",
+            "min": 173,
+            "max": 211
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:aria]], [[character:alice]], [[character:jane-doe]], [[character:piper]], [[character:grace]], [[character:burnice]], [[character:miyabi]], [[character:yanagi]]; [[character:sunna]], [[character:yuzuha]], [[character:nicole]]."
         },

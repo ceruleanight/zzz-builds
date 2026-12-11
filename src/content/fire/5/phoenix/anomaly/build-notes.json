@@ -3,15 +3,40 @@
         "en": "Anomaly"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2400,
+            "max": 2600,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 750,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 330,
+            "max": 420,
+            "open_ended": true
+        },
+        {
+            "stat": "am",
+            "min": 255
+        }
+    ],
     "notes": [
         {
             "en": "[[character:phoenix]] is an Anomaly driver for Vortex teams. Her Core Passive gives every squad member's Anomaly hits a chance to critically hit against Sear enemies. This applies to Vortex but not to Disorder, so a Wind Anomaly agent is close to mandatory."
         },
         {
             "en": "Her own CRIT DMG does not apply to Disorders, so build around the number of Vortexes. Avoid over-capping Anomaly buildup, since the excess is wasted triggers. Reaching 255 [[stat:am]] caps the extra CRIT Rate from her Sear effect."
-        },
-        {
-            "en": "Target stats at level 60: ATK 2,400 to 2,600+, HP 9,500+, DEF 750+, Anomaly Proficiency 330 to 420+ and Anomaly Mastery 255."
         },
         {
             "en": "[[character:velina]] is the top partner, because Wind Vortexes are what her CRIT passive boosts most. Without Velina, Phoenix's damage drops sharply."

@@ -3,10 +3,45 @@
         "en": "Stun"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: ATK 2,200 to 2,500+, HP 9,500+, DEF 750+, CRIT Rate 74.6% to 100% (76% is needed to max her CRIT RATE with Signature W-Engine), CRIT DMG 70% to 100%+, Energy Regen 2.88+ (3.12 needed to max her Impact, but this needs 2x 2-piece ER set effects)."
+            "stat": "atk",
+            "min": 2200,
+            "max": 2500,
+            "open_ended": true
         },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 750,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 74.6,
+            "max": 100,
+            "unit": "%",
+            "note": "76% is needed to max her CRIT RATE with Signature W-Engine"
+        },
+        {
+            "stat": "cd",
+            "min": 70,
+            "max": 100,
+            "unit": "%",
+            "open_ended": true
+        },
+        {
+            "stat": "er",
+            "min": 2.88,
+            "open_ended": true,
+            "note": "3.12 needed to max her Impact, but this needs 2x 2-piece ER set effects"
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:sigrid]]; [[character:pyrois]]; [[character:claret]]; [[character:sunna]], [[character:rina]], [[character:lucia]]."
         },

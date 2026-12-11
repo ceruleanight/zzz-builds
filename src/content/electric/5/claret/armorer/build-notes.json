@@ -3,12 +3,28 @@
         "en": "Armorer DPS"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "def",
+            "min": 2300,
+            "max": 2600,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 128.9,
+            "unit": "%",
+            "note": "with her signature"
+        }
+    ],
     "notes": [
         {
             "en": "[[character:claret]] converts CRIT DMG into CRIT Rate, so stack CRIT Rate and aim to get as close to 200% as possible after her Core Passive, W-Engine and team buffs. Laceration DMG is fixed."
-        },
-        {
-            "en": "Target stats at level 60: DEF 2,300 to 2,600+, HP 9,500+ and CRIT Rate 128.9% with her signature."
         },
         {
             "en": "[[character:norma]] is among the best Stunners for her. Her buffs and signature fit Armorers, she provides Quick Assists on demand (so Astral Voice works), and her Chain Attack conversions help with resource management."

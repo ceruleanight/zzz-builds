@@ -3,12 +3,46 @@
         "en": "Rupture DPS"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "sheer-force",
+            "min": 2100,
+            "max": 2400
+        },
+        {
+            "stat": "atk",
+            "min": 1800,
+            "max": 2000,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 16000,
+            "max": 18000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 600,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 80,
+            "max": 90,
+            "unit": "%",
+            "note": "including the disc bonus"
+        },
+        {
+            "stat": "cd",
+            "min": 140,
+            "max": 160,
+            "unit": "%"
+        }
+    ],
     "notes": [
         {
             "en": "[[character:yixuan]] deals Sheer DMG, which ignores enemy DEF, so PEN and PEN Ratio do nothing for her. She scales from HP, CRIT Rate and CRIT DMG, and deals most of her damage during Stun."
-        },
-        {
-            "en": "Target stats at level 60: Sheer Force 2,100 to 2,400, ATK 1,800 to 2,000+, HP 16,000 to 18,000+, DEF 600+, CRIT Rate 80 to 90% (including the disc bonus) and CRIT DMG 140 to 160%."
         },
         {
             "en": "[[character:lucia]] is by far the best partner. She is the dedicated Rupture support with a huge amount of Sheer Force, extra max HP, CRIT DMG and DMG%, and better Decibel generation and Daze than [[character:astra-yao]] or [[character:pan-yinhu]]."

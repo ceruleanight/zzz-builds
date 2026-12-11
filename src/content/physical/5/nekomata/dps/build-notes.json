@@ -3,10 +3,40 @@
         "en": "DPS"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: ATK 2,500 to 3,100+ (Optional), HP 9,500+, DEF 800+, CRIT Rate 70% to 80%+, CRIT DMG 140% to 160%+."
+            "stat": "atk",
+            "min": 2500,
+            "max": 3100,
+            "open_ended": true,
+            "note": "Optional"
         },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 70,
+            "max": 80,
+            "unit": "%",
+            "open_ended": true
+        },
+        {
+            "stat": "cd",
+            "min": 140,
+            "max": 160,
+            "unit": "%",
+            "open_ended": true
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:dialyn]]; [[character:seed]]; [[character:sunna]], [[character:rina]]; [[character:astra-yao]], [[character:nicole]]."
         },

@@ -3,9 +3,46 @@
         "en": "Rupture DPS"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "sheer-force",
+            "min": 2200,
+            "open_ended": true
+        },
+        {
+            "stat": "atk",
+            "min": 1800,
+            "max": 2000,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 18000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 600,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 90,
+            "max": 100,
+            "unit": "%",
+            "note": "in combat, including the disc bonus and signature W-Engine"
+        },
+        {
+            "stat": "cd",
+            "min": 120,
+            "max": 150,
+            "unit": "%",
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
-            "en": "[[character:starlight-billy]] needs a lot of Sheer Force and HP. Target stats at level 60: Sheer Force 2,200+, ATK 1,800 to 2,000+, HP 18,000+, DEF 600+, CRIT Rate 90 to 100% (in combat, including the disc bonus and signature W-Engine) and CRIT DMG 120 to 150%+."
+            "en": "[[character:starlight-billy]] needs a lot of Sheer Force and HP."
         },
         {
             "en": "[[character:dialyn]] has nearly everything he wants. Both are Physical, so her Daze is always effective, her Ultimate conversion suits his strongest skill, and her Stun extension helps with his long attack animations."

@@ -3,10 +3,39 @@
         "en": "Support"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: ATK 1,923 (Lvl 16 Special), 2,000 (Lvl 15 Special), 2,475 (Lvl 10 Special), 2,700 (Lvl 8 Special), HP 10,000+, DEF 800+, CRIT Rate 40% to 60%+ (Optional), CRIT DMG 100% to 120%+ (Optional)."
+            "stat": "atk",
+            "text": "1,923 (Lvl 16 Special), 2,000 (Lvl 15 Special), 2,475 (Lvl 10 Special), 2,700 (Lvl 8 Special)"
         },
+        {
+            "stat": "hp",
+            "min": 10000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 40,
+            "max": 60,
+            "unit": "%",
+            "open_ended": true,
+            "note": "Optional"
+        },
+        {
+            "stat": "cd",
+            "min": 100,
+            "max": 120,
+            "unit": "%",
+            "open_ended": true,
+            "note": "Optional"
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:evelyn]]; [[character:lighter]]; [[character:burnice]], [[character:piper]]."
         }

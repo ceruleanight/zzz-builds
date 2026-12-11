@@ -3,12 +3,40 @@
         "en": "Anomaly"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2300,
+            "max": 2800,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9000,
+            "max": 10000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 375,
+            "max": 420,
+            "open_ended": true,
+            "note": "in combat; 420 is required to cap the 600 flat Combat ATK in Passion State"
+        },
+        {
+            "stat": "am",
+            "min": 192,
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:jane-doe]] is the greedy on-field Anomaly DPS who relies on Perfect Dodges to sustain Passion State and her signature's stacks. Her Core Passive allows all Assaults to CRIT, so her CRIT stats do not matter."
-        },
-        {
-            "en": "Target stats at level 60: ATK 2,300 to 2,800+, HP 9,000 to 10,000+, DEF 800+, Anomaly Proficiency 375 to 420+ (in combat; 420 is required to cap the 600 flat Combat ATK in Passion State) and Anomaly Mastery 192+."
         },
         {
             "en": "[[character:velina]] is an ideal match: Jane's Core Passive lets Assault DMG crit, and Vortex counts as Assault DMG, so it can crit too. That makes Velina a far better partner than previous agents such as [[character:alice]] or [[character:nangong-yu]]. [[character:remielle]] also works."

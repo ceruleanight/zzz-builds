@@ -3,12 +3,49 @@
         "en": "Stun"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "impact",
+            "min": 169,
+            "max": 190,
+            "open_ended": true
+        },
+        {
+            "stat": "atk",
+            "min": 1700,
+            "max": 2000,
+            "open_ended": true,
+            "note": "optional"
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 50,
+            "unit": "%",
+            "open_ended": true,
+            "note": "needed for King of the Summit"
+        },
+        {
+            "stat": "cd",
+            "min": 100,
+            "max": 120,
+            "unit": "%",
+            "open_ended": true,
+            "note": "optional"
+        }
+    ],
     "notes": [
         {
             "en": "[[character:anby]] mainly wants to deal Daze, and her personal damage is not that high, so pick the W-Engine with the highest Daze output. The percentages show damage first and Daze second."
-        },
-        {
-            "en": "Target stats at level 60: Impact 169 to 190+, ATK 1,700 to 2,000+ (optional), HP 9,500+, DEF 800+, CRIT Rate 50%+ (needed for King of the Summit) and CRIT DMG 100 to 120%+ (optional)."
         },
         {
             "en": "[[character:harumasa]] and [[character:zhu-yuan]] both get a great free-to-play stunner in her. Her quick Daze application fills their downtime, and she can replace [[character:qingyi]] if you do not have her."

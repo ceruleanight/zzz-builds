@@ -3,10 +3,26 @@
         "en": "Support"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: ATK 1,800+, HP 22,000 to 24,000+ (Focus on hitting 24,000!), DEF 800+."
+            "stat": "atk",
+            "min": 1800,
+            "open_ended": true
         },
+        {
+            "stat": "hp",
+            "min": 22000,
+            "max": 24000,
+            "open_ended": true,
+            "note": "Focus on hitting 24,000!"
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:yixuan]], [[character:manato]], [[character:banyue]]; [[character:yidhari]]."
         }

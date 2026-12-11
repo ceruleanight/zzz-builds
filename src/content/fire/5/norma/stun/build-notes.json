@@ -3,12 +3,38 @@
         "en": "Stun"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2400,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 80,
+            "max": 100,
+            "unit": "%"
+        },
+        {
+            "stat": "cd",
+            "min": 100,
+            "unit": "%",
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:norma]] relies on her Core Passive for both Daze and damage, so CRIT Rate matters. She has two W-Engine percentages: damage first, Daze second, relative to her signature at S1."
-        },
-        {
-            "en": "Target stats at level 60: ATK 2,400+, HP 9,500+, DEF 800+, CRIT Rate 80 to 100% and CRIT DMG 100%+."
         },
         {
             "en": "[[character:sunna]] and Norma together make a very strong generic pair that any Attacker can slot in as a final pick. Between them they have enough buffs, Daze and personal damage to clear most endgame content."

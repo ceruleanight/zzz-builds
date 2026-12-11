@@ -3,12 +3,40 @@
         "en": "DPS"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2500,
+            "max": 2700,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 50,
+            "max": 57,
+            "unit": "%",
+            "note": "with her signature, before combat"
+        },
+        {
+            "stat": "cd",
+            "min": 110,
+            "unit": "%",
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:cissia]] deals most of her damage with Basic Attacks and has few personal DMG bonuses, so generalist DMG sets and Energy Regen for her Core Passive matter most."
-        },
-        {
-            "en": "Target stats at level 60: ATK 2,500 to 2,700+, HP 9,000+, DEF 800+, CRIT Rate 50 to 57% (with her signature, before combat) and CRIT DMG 110%+."
         },
         {
             "en": "[[character:seed]] is the unquestionable best partner. Both are Electric, so there is no attribute mismatch, and both bring DEF shred (Cordis Germina and Cissia's Core Passive). She can be run with other Electric Attackers such as [[character:soldier-0-anby]] and [[character:harumasa]], but they fall behind."

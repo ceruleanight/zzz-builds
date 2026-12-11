@@ -3,10 +3,36 @@
         "en": "Anomaly"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: ATK 2,500-2,800+, HP 9,000+, DEF 800+, Anomaly Mastery 150+, Anomaly Proficiency 350 to 450+."
+            "stat": "atk",
+            "min": 2500,
+            "max": 2800,
+            "open_ended": true
         },
+        {
+            "stat": "hp",
+            "min": 9000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "am",
+            "min": 150,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 350,
+            "max": 450,
+            "open_ended": true
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:velina]], [[character:remielle]]; [[character:nangong-yu]], [[character:yuzuha]]; [[character:vivian]], [[character:burnice]]; [[character:astra-yao]], [[character:nicole]], [[character:lucy]]."
         },

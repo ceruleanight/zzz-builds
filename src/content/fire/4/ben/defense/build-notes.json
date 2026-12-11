@@ -3,12 +3,45 @@
         "en": "DPS"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2700,
+            "max": 3600,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 11500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 1400,
+            "max": 2600,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 50,
+            "max": 60,
+            "unit": "%",
+            "open_ended": true
+        },
+        {
+            "stat": "cd",
+            "min": 100,
+            "max": 120,
+            "unit": "%",
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:ben]] takes most of his damage from EX Specials and his Ultimate, and relies on a lot of HP and DEF. Percentages are team buffed calculations, relative to Tremor Trigram Vessel at S1."
         },
         {
-            "en": "Target stats at level 60: ATK 2,700 to 3,600+, HP 11,500+, DEF 1,400 to 2,600+, CRIT Rate 50 to 60%+ and CRIT DMG 100 to 120%+. Aim for 70%+ CRIT Rate if you run Inferno Metal."
+            "en": "Aim for 70%+ CRIT Rate if you run Inferno Metal."
         },
         {
             "en": "[[character:orphie-magus]] is by far Ben's best teammate. She is more than a sub damage dealer, with numbers comparable to Ben's own depending on how her resources are managed. Her Zeroed In buff is strong and needs some management on Stun openers."

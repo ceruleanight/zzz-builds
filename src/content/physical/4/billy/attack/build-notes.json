@@ -3,12 +3,40 @@
         "en": "DPS"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2400,
+            "max": 2800,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 70,
+            "max": 80,
+            "unit": "%"
+        },
+        {
+            "stat": "cd",
+            "min": 140,
+            "max": 160,
+            "unit": "%",
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:billy]] loops constant Basic Attacks, Dash Attacks and Dodge Counters, so sets and W-Engines that reward those do best. The percentages on the W-Engines are relative to his signature at S5."
-        },
-        {
-            "en": "Target stats at level 60: ATK 2,400 to 2,800+, HP 9,000+, DEF 800+, CRIT Rate 70 to 80% and CRIT DMG 140 to 160%+."
         },
         {
             "en": "[[character:dialyn]] is easily the best Stunner for him. As a Physical agent she enables his Additional Ability, and she can supply extra Ultimates through her conversion. With [[character:astra-yao]] the team has huge damage buffs."

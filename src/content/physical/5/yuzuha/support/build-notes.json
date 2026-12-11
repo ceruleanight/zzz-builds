@@ -3,10 +3,33 @@
         "en": "Support"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: ATK 3,000+, HP 11,000+, DEF 800+, Anomaly Proficiency 200+, Anomaly Mastery 171."
+            "stat": "atk",
+            "min": 3000,
+            "open_ended": true
         },
+        {
+            "stat": "hp",
+            "min": 11000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 200,
+            "open_ended": true
+        },
+        {
+            "stat": "am",
+            "min": 171
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:velina]]; [[character:nangong-yu]]; [[character:jane-doe]], [[character:piper]], [[character:promeia]]; [[character:miyabi]]; [[character:vivian]], [[character:burnice]]."
         }

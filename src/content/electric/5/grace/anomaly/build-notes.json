@@ -3,12 +3,39 @@
         "en": "Anomaly"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2300,
+            "max": 3000,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "am",
+            "min": 150,
+            "max": 190,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 350,
+            "max": 450,
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:grace]] gets much more value from Shock in her Additional Ability than from Disorder, so she is best in Shock teams. In Disorder teams she works but is a poor fit."
-        },
-        {
-            "en": "Target stats at level 60: ATK 2,300 to 3,000+, HP 9,500+, DEF 800+, Anomaly Mastery 150 to 190+ and Anomaly Proficiency 350 to 450+."
         },
         {
             "en": "[[character:remielle]] and [[character:velina]] are strong partners. [[character:yuzuha]] can feel like a must-have to keep Disorders going, and her general buff value is incredibly high. [[character:nangong-yu]] is also a big help."

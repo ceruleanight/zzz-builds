@@ -3,10 +3,39 @@
         "en": "DPS"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: ATK 2,800 to 3,200+, HP 9,500+, DEF 750+, CRIT Rate 57% to 72% (before Sol Exuvia and M1), CRIT DMG 140% to 180%+."
+            "stat": "atk",
+            "min": 2800,
+            "max": 3200,
+            "open_ended": true
         },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 750,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 57,
+            "max": 72,
+            "unit": "%",
+            "note": "before Sol Exuvia and M1"
+        },
+        {
+            "stat": "cd",
+            "min": 140,
+            "max": 180,
+            "unit": "%",
+            "open_ended": true
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:sunna]], [[character:nicole]], [[character:dialyn]]; [[character:ju-fufu]], [[character:nangong-yu]]; [[character:astra-yao]], [[character:zhao]], [[character:lycaon]], [[character:rina]]."
         },

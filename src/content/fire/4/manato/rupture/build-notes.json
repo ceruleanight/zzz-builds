@@ -3,10 +3,46 @@
         "en": "Rupture DPS"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: Sheer Force 2,100 to 2,400+, ATK 1,800+, HP 18,000+, DEF 600+, CRIT Rate 44% to 66%+ (90 to 100% in-combat), CRIT DMG 120% to 150%+ (before combat)."
+            "stat": "sheer-force",
+            "min": 2100,
+            "max": 2400,
+            "open_ended": true
         },
+        {
+            "stat": "atk",
+            "min": 1800,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 18000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 600,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 44,
+            "max": 66,
+            "unit": "%",
+            "open_ended": true,
+            "note": "90 to 100% in-combat"
+        },
+        {
+            "stat": "cd",
+            "min": 120,
+            "max": 150,
+            "unit": "%",
+            "open_ended": true,
+            "note": "before combat"
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:pan-yinhu]], [[character:lucia]]; [[character:dialyn]]; [[character:ju-fufu]]."
         },

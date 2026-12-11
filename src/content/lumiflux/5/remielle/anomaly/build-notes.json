@@ -3,12 +3,34 @@
         "en": "Anomaly"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "text": "about 4,000 (more adds little)"
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 750,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 370,
+            "max": 460,
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:remielle]] scales almost entirely from ATK% and [[stat:ap]]. Going above her ATK target adds no meaningful damage, so keep ATK% substats until about 4,000 ATK on the stat screen, then switch to Anomaly Proficiency."
         },
         {
-            "en": "Target stats at level 60: ATK about 4,000 (more adds little), HP 9,500+, DEF 750+ and Anomaly Proficiency 370 to 460+. The Anomaly Proficiency range depends on your Disc 4 and 2-piece choices."
+            "en": "The Anomaly Proficiency range depends on your Disc 4 and 2-piece choices."
         },
         {
             "en": "[[character:velina]] is an indispensable partner. Remielle's long animations hurt Disorder teams, triple Anomaly teams cannot use Yuzuha, and Velina's Anomaly buildup RES reduction helps a lot."

@@ -3,12 +3,37 @@
         "en": "Anomaly"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2400,
+            "max": 2600,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 750,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 330,
+            "max": 420,
+            "open_ended": true
+        },
+        {
+            "stat": "er",
+            "min": 2.88
+        }
+    ],
     "notes": [
         {
             "en": "[[character:velina]] needs [[stat:er]] to max out her Core Passive, and she gets both Wind DMG and Anomaly Mastery from it. Any 2-piece set that gives Energy Regen is ideal."
-        },
-        {
-            "en": "Target stats at level 60: ATK 2,400 to 2,600+, HP 9,500+, DEF 750+, Anomaly Proficiency 330 to 420+ and Energy Regen 2.88."
         },
         {
             "en": "[[character:yuzuha]] is the biggest value add to any Wind team. Vortex needs fast Anomaly buildup, and the other supports lead to significant score losses."

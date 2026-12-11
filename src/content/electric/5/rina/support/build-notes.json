@@ -3,10 +3,39 @@
         "en": "Support"
     },
     "best": true,
-    "notes": [
+    "target_stats": [
         {
-            "en": "Target stats at level 60: ATK 2,000 to 2,600+ (Optional), HP 10,500+, DEF 800+, Anomaly Proficiency 200 to 300 (Optional), PEN Ratio 38% to 72% (72% Grants full 30% team buff at Core Passive 6)."
+            "stat": "atk",
+            "min": 2000,
+            "max": 2600,
+            "open_ended": true,
+            "note": "Optional"
         },
+        {
+            "stat": "hp",
+            "min": 10500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 200,
+            "max": 300,
+            "note": "Optional"
+        },
+        {
+            "stat": "pen",
+            "min": 38,
+            "max": 72,
+            "unit": "%",
+            "note": "72% Grants full 30% team buff at Core Passive 6"
+        }
+    ],
+    "notes": [
         {
             "en": "Partners Prydwen lists for this agent (each group is one entry in its synergy list): [[character:yanagi]], [[character:jane-doe]]; [[character:harumasa]]."
         }

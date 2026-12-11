@@ -3,12 +3,41 @@
         "en": "Anomaly"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2600,
+            "max": 2900,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9500,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 750,
+            "open_ended": true
+        },
+        {
+            "stat": "ap",
+            "min": 330,
+            "max": 420,
+            "open_ended": true
+        },
+        {
+            "stat": "am",
+            "min": 184,
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:alice]] gets more Blade Etiquette and much bigger Assault damage from Disorders, so she wants Anomaly partners that apply Anomalies in quick bursts for her to Disorder."
         },
         {
-            "en": "Target stats at level 60: ATK 2,600 to 2,900+, HP 9,500+, DEF 750+, Anomaly Proficiency 330 to 420+ and Anomaly Mastery 184+. Her signature adds another 60 Anomaly Mastery in combat."
+            "en": "Her signature adds another 60 Anomaly Mastery in combat."
         },
         {
             "en": "Secondary Anomaly DPS partners: [[character:vivian]], [[character:yanagi]], [[character:burnice]] and [[character:grace]]. [[character:vivian]] is the strongest because she deals great damage while applying a lot of Anomaly."

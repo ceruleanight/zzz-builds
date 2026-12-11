@@ -3,12 +3,41 @@
         "en": "DPS"
     },
     "best": true,
+    "target_stats": [
+        {
+            "stat": "atk",
+            "min": 2400,
+            "max": 3000,
+            "open_ended": true
+        },
+        {
+            "stat": "hp",
+            "min": 9000,
+            "open_ended": true
+        },
+        {
+            "stat": "def",
+            "min": 800,
+            "open_ended": true
+        },
+        {
+            "stat": "cr",
+            "min": 70,
+            "max": 80,
+            "unit": "%",
+            "open_ended": true
+        },
+        {
+            "stat": "cd",
+            "min": 140,
+            "max": 160,
+            "unit": "%",
+            "open_ended": true
+        }
+    ],
     "notes": [
         {
             "en": "[[character:corin]] has big damage windows concentrated in a few key abilities. Two values show on the W-Engines: damage first, Daze second, relative to Steel Cushion at S1."
-        },
-        {
-            "en": "Target stats at level 60: ATK 2,400 to 3,000+, HP 9,000+, DEF 800+, CRIT Rate 70 to 80%+ and CRIT DMG 140 to 160%+."
         },
         {
             "en": "[[character:dialyn]] is easily the best Stunner and far surpasses any double support comp at Corin's release. As a Physical agent she enables Corin's Additional Ability, which was rarely met in her earlier best teams, and she helps with Decibel generation."

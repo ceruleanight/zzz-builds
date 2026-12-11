@@ -4,6 +4,7 @@ import Disc from '../../components/Disc.astro';
 import DiscStats from '../../components/DiscStats.astro';
 import Talent from '../../components/Talent.astro';
 import Notes from '../../components/Notes.astro';
+import TargetStats from '../../components/TargetStats.astro';
 import BuildTips from '../../components/BuildTips.astro';
 import CharacterPageLayout from '../../layouts/CharacterLayout.astro';
 import { getCharacterPageData } from '../../utils/character-page';
@@ -104,6 +105,9 @@ const noteMarkerExplanation = t(locale, 'ui', 'Note marker explanation', undefin
                   {build.talents && <Talent talents={build.talents} locale={locale} />}
                   {build.discs.mainstats && build.discs.substats && (
                     <DiscStats discs={build.discs} locale={locale} />
+                  )}
+                  {build.buildNote?.target_stats?.length > 0 && (
+                    <TargetStats stats={build.buildNote.target_stats} locale={locale} lang={currentLang} />
                   )}
                 </div>
                 <Notes notes={build.notes} buildNote={build.buildNote} locale={locale} />

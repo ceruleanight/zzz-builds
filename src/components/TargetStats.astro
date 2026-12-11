@@ -1,0 +1,121 @@
+---
+import { t } from '../utils/i18n';
+
+type TargetStat = {
+  stat: string;
+  min?: number;
+  max?: number;
+  unit?: string;
+  open_ended?: boolean;
+  note?: string;
+  /** Verbatim value for irregular targets that do not fit min/max. */
+  text?: string;
+};
+
+const { stats, locale, lang = 'en' } = Astro.props as {
+  stats: TargetStat[];
+  locale: any;
+  lang?: string;
+};
+
+/** Target stats are totals on the stat screen, so HP/ATK/DEF are not the flat disc stats. */
+const dictionaryKey: Record<string, string> = {
+  hp: 'total-hp',
+  atk: 'total-atk',
+  def: 'total-def',
+};
+
+let numberFormat: Intl.NumberFormat;
+try {
+  numberFormat = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 });
+} catch {
+  numberFormat = new Intl.NumberFormat('en', { maximumFractionDigits: 2 });
+}
+
+const formatValue = (item: TargetStat) => {
+  if (item.text) return item.text;
+  if (item.min === undefined) return '';
+  const unit = item.unit ?? '';
+  const range =
+    item.max !== undefined
+      ? `${numberFormat.format(item.min)}–${numberFormat.format(item.max)}`
+      : numberFormat.format(item.min);
+  return `${range}${unit}${item.open_ended ? '+' : ''}`;
+};
+
+const items = (stats ?? []).map((item) => ({
+  label: t(locale, 'stat', dictionaryKey[item.stat] ?? item.stat),
+  value: formatValue(item),
+  note: item.note,
+}));
+---
+
+{
+  items.length > 0 && (
+    <div class="card notes-card target-stats-card">
+      <h2>{t(locale, 'ui', 'Target Stats')}</h2>
+      <dl class="target-stats-grid">
+        {items.map((item) => (
+          <div class="target-stat">
+            <dt>{item.label}</dt>
+            <dd>
+              <span class="target-stat-value">{item.value}</span>
+              {item.note && <span class="target-stat-note">{item.note}</span>}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  )
+}
+
+<style>
+  .target-stats-grid {
+    display: grid;
+    gap: 0;
+    margin: 0;
+  }
+
+  .target-stat {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 6px;
+    align-items: center;
+    padding: 7px 0;
+  }
+
+  .target-stat + .target-stat {
+    border-top: 1px solid var(--line);
+  }
+
+  .target-stat dt {
+    margin: 0;
+    color: var(--mu);
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .target-stat dd {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 2px 6px;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  .target-stat-value {
+    color: var(--tx);
+    font-size: 16px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  .target-stat-note {
+    color: var(--mu);
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    align-self: center;
+    opacity: 0.75;
+  }
+</style>
